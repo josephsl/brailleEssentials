@@ -2,7 +2,10 @@
 
 * Authors: Joseph Lee, Dalen
 
-IMPORTANT: this is a fork of Braille Extender (original author: André-Abush Clause). The rest of this document is based on Braille Extender user guide with changes to add-on names and usage details. For a list of changes made between each Braille Essentials add-on releases, refer to [changelogs for add-on releases][1] document.
+IMPORTANT:
+
+* This is a fork of Braille Extender (original author: André-Abush Clause). The rest of this document is based on Braille Extender user guide with changes to add-on names and usage details. For a list of changes made between each Braille Essentials add-on releases, refer to [changelogs for add-on releases][1] document.
+* Braille Essentials (and in extension, BrailleExtender) cannot be used on Windows-based braille devices such as HumanWare BrailleNote Evolve due to use of customized NVDA on these devices (installing and enabling Braille Essentials on these devices can cause the device, the ad-on, or a combination of these to not work properly).
 
 NVDA add-on that extends braille output, input, scrolling, and display-specific gestures.
 
