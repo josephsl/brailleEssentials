@@ -25,8 +25,6 @@ Hooks: ``VirtualBuffer.getBrailleRegions``, content-change counters on ``Virtual
 table-navigation fallbacks. All are undone by :func:`uninstall_virtual_buffer_table_braille`.
 """
 
-from __future__ import annotations
-
 from collections.abc import Iterable
 from typing import Any, Literal, NamedTuple
 

@@ -3,8 +3,6 @@
 # Copyright 2016-2027 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
 """Build and cache the Liblouis table chain (dictionaries, main table, additional output pass)."""
 
-from __future__ import annotations
-
 import os
 from typing import Optional
 

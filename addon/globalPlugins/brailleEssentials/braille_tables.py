@@ -3,9 +3,6 @@
 # Copyright 2016-2027 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
 """Orchestrate custom tables, preferred lists, dictionaries, and the Liblouis chain."""
 
-from __future__ import annotations
-
-
 def refresh_table_system(*, apply_handlers: bool = False) -> None:
 	"""Refresh the full braille table stack in a fixed order (one registration pass).
 

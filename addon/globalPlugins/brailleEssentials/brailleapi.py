@@ -14,8 +14,6 @@ Import symbols from here instead of ``braille.X`` / ``brailleInput.X``, and use
 up. ``braille.handler`` is still a real attribute of ``braille`` and can be used directly.
 """
 
-from __future__ import annotations
-
 import importlib
 import sys
 from typing import Any

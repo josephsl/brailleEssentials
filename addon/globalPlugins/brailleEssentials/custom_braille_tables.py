@@ -2,8 +2,6 @@
 # custom_braille_tables.py - Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 """Manage user-defined braille tables via NVDA's brailleTables API (NVDA 2024.3+)."""
 
-from __future__ import annotations
-
 import json
 import os
 import shutil

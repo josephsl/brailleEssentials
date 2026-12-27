@@ -11,8 +11,6 @@ The deciders look at the current speech mode on each call, so NVDA becomes audib
 soon as speech is turned back on, whatever command was used to change the speech mode.
 """
 
-from __future__ import annotations
-
 import config
 import nvwave
 import tones

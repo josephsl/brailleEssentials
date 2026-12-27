@@ -11,8 +11,6 @@ inside the same terminal. We patch caret handling to keep review tether and refr
 ``handleReviewMove`` instead.
 """
 
-from __future__ import annotations
-
 import itertools
 from typing import Any, Callable
 
