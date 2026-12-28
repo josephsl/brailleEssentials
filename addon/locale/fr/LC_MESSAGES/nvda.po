@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-14 11:59+0000\n"
-"PO-Revision-Date: 2026-12-14 12:00\n"
+"POT-Creation-Date: 2026-12-28 04:17+0000\n"
+"PO-Revision-Date: 2026-12-28 04:18\n"
 "Last-Translator: \n"
 "Language-Team: French\n"
 "Language: fr_FR\n"
@@ -325,7 +325,7 @@ msgid "Always ignore &blank line"
 msgstr "Toujours ignorer les lignes &vides"
 
 #. Translators: no custom braille table selected for input or output.
-#: addon\globalPlugins\brailleEssentials\custom_braille_tables.py:112
+#: addon\globalPlugins\brailleEssentials\custom_braille_tables.py:110
 #: addon\globalPlugins\brailleEssentials\settings.py:715
 msgid "None"
 msgstr "Aucune"
@@ -1786,31 +1786,31 @@ msgid "Automatic ({name})"
 msgstr "Automatique ({name})"
 
 #. Translators: Extra detail appended to a table coordinate flash (e.g. row 2 (column 3)).
-#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:303
+#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:301
 #, python-brace-format
 msgid "{main} ({detail})"
 msgstr ""
 
 #. Translators: Merged table columns in a braille routing flash (e.g. columns 1-3).
-#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:349
+#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:347
 #, python-brace-format
 msgid "columns {start}-{end}"
 msgstr ""
 
 #. Translators: A single table column in a braille routing flash (e.g. column 2).
-#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:351
+#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:349
 #, python-brace-format
 msgid "column {column}"
 msgstr ""
 
 #. Translators: Merged table rows in a braille routing flash (e.g. rows 2-4).
-#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:357
+#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:355
 #, python-brace-format
 msgid "rows {start}-{end}"
 msgstr ""
 
 #. Translators: A single table row in a braille routing flash (e.g. row 2).
-#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:359
+#: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:357
 #, python-brace-format
 msgid "row {row}"
 msgstr ""
