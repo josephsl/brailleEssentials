@@ -4,6 +4,10 @@ This document lists release changelogs for Braille Essentials add-on.
 
 Note: forked from BrailleExtender in May 2026.
 
+## Version 27.01
+
+* Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands.
+
 ## Version 26.12
 
 * Updated the add-on code to BrailleExtender commit 2feb287d (2026-11-08):
