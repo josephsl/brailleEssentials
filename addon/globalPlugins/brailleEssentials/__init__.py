@@ -1053,7 +1053,6 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		else:
 			braille.handler.message(_("I:{I} ⣿ O: {O}").format(I=inTable, O=ouTable))
 			speech.speakMessage(_("Input: {I}; Output: {O}").format(I=inTable, O=ouTable))
-		return
 
 	@script(
 		description=_(
@@ -1099,7 +1098,6 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self.reverseScrollBtns()
 		if not sil:
 			ui.message(_("Braille Essentials reloaded"))
-		return
 
 	@script(
 		description=_("Reload Braille Essentials settings, gesture maps, and patches without restarting NVDA")
@@ -1187,34 +1185,29 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self.toggleModifier("control", sil)
 		if sil:
 			self.getActualModifiers()
-		return
 
 	@script(description=_modifier_keys_script_description("NVDA"), bypassInputHelp=True)
 	def script_nvda(self, gesture=None):
 		self.toggleModifier("nvda")
 		self.getActualModifiers()
-		return
 
 	@script(description=_modifier_keys_script_description("ALT"), bypassInputHelp=True)
 	def script_alt(self, gesture=None, sil=True):
 		self.toggleModifier("alt", sil)
 		if sil:
 			self.getActualModifiers()
-		return
 
 	@script(description=_modifier_keys_script_description("windows"))
 	def script_win(self, gesture=None, sil=True):
 		self.toggleModifier("windows", sil)
 		if sil:
 			self.getActualModifiers()
-		return
 
 	@script(description=_modifier_keys_script_description("SHIFT"))
 	def script_shift(self, gesture=None, sil=True):
 		self.toggleModifier("shift", sil)
 		if sil:
 			self.getActualModifiers()
-		return
 
 	@script(description=_modifier_keys_script_description("control+windows"))
 	def script_ctrlWin(self, gesture):
@@ -1286,7 +1279,6 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		self.clearMessageFlash()
 		if not config.conf["brailleEssentials"]["beepsModifiers"]:
 			ui.message(_("Keyboard shortcut cancelled"))
-		return
 
 	@script(description=_("Scroll the braille display backward by one full width"), bypassInputHelp=True)
 	def script_braille_scrollBack(self, gesture):
