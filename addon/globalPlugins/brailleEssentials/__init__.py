@@ -64,7 +64,6 @@ from . import undefinedchars
 from . import utils
 from .common import (
 	addonName,
-	addonURL,
 	addonVersion,
 	punctuationSeparator,
 	RC_NORMAL,

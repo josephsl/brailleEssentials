@@ -376,8 +376,6 @@ def is_table_usable(table_file_name: str) -> bool:
 
 def ensure_usable_table_file_name(table_file_name: str, *, is_input: bool) -> str:
 	"""Return a registered table file name, falling back to the language default if needed."""
-	from .common import default_braille_table_file_for_cur_language
-
 	if table_file_name == "auto":
 		return default_braille_table_file_for_cur_language(is_input=is_input)
 	if is_table_usable(table_file_name):

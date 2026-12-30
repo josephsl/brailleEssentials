@@ -82,7 +82,6 @@ from .utils import (
 	log_exception_once,
 	getCharFromValue,
 	getCurrentBrailleTables,
-	getSpeechSymbols,
 	getTether,
 	get_control_type,
 	get_output_reason,

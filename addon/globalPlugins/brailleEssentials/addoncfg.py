@@ -345,7 +345,6 @@ def _sync_preferred_table_list_config(config_key: str, tables: list[str]) -> Non
 def sync_preferred_table_lists() -> None:
 	"""Rebuild preferred input/output table lists from NVDA's registered tables and config."""
 	from . import custom_braille_tables
-	from . import utils
 	from .common import parse_braille_table_list
 
 	global inputTables, outputTables
