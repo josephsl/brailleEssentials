@@ -4,7 +4,7 @@
 # Copyright 2016-2027 Joseph Lee, André-Abush CLAUSE, released under GPL.
 
 from enum import StrEnum, auto
-from typing import Any, Dict, List, Sequence, Tuple, Final
+from typing import Any, Sequence, Final
 
 import addonHandler
 import api
@@ -67,7 +67,7 @@ class RotorId(StrEnum):
 
 addonHandler.initTranslation()
 
-ROTOR_LABELS: Dict[str, str] = {
+ROTOR_LABELS: dict[str, str] = {
 	RotorId.default.value: _("Default"),
 	RotorId.moveInText.value: _("Text navigation"),
 	RotorId.textSelection.value: _("Selection navigation"),
@@ -119,9 +119,9 @@ ROTOR_LABELS: Dict[str, str] = {
 	RotorId.prefInputTable.value: _("Input braille tables"),
 }
 
-ROTOR_IDS: Tuple[str, ...] = tuple(m.value for m in RotorId)
+ROTOR_IDS: tuple[str, ...] = tuple(m.value for m in RotorId)
 
-_DEFAULT_ORDER_MEMBERS: Final[Tuple[RotorId, ...]] = (
+_DEFAULT_ORDER_MEMBERS: Final[tuple[RotorId, ...]] = (
 	RotorId.default,
 	RotorId.moveInText,
 	RotorId.textSelection,
@@ -134,7 +134,7 @@ _DEFAULT_ORDER_MEMBERS: Final[Tuple[RotorId, ...]] = (
 	RotorId.Table,
 	RotorId.moveInTable,
 )
-DEFAULT_MASTER_ORDER: Tuple[str, ...] = tuple(m.value for m in _DEFAULT_ORDER_MEMBERS)
+DEFAULT_MASTER_ORDER: tuple[str, ...] = tuple(m.value for m in _DEFAULT_ORDER_MEMBERS)
 DEFAULT_ENABLED_ROTOR_IDS: frozenset[str] = frozenset(DEFAULT_MASTER_ORDER)
 
 FULL_ROTOR_GESTURE_IDS: frozenset[str] = frozenset(
@@ -172,7 +172,7 @@ _SKIP_ITER_PROBE_IDS: frozenset[str] = frozenset(
 _NO_DOC_ITER_PROBE_IDS: frozenset[str] = frozenset(_NO_QUICKNAV_PROBE_IDS | _SKIP_ITER_PROBE_IDS)
 
 # RotorId StrEnum values are lowercased; NVDA browseMode.addQuickNav uses camelCase itemType strings.
-_NVDA_QUICKNAV_ITEM_TYPES: Dict[str, str] = {
+_NVDA_QUICKNAV_ITEM_TYPES: dict[str, str] = {
 	"visitedlink": "visitedLink",
 	"unvisitedlink": "unvisitedLink",
 	"formfield": "formField",
@@ -375,7 +375,7 @@ def _iter_probe_quick_nav(ti, rotor_id_str: str) -> bool:
 
 
 _support_state: tuple | None = None
-_support_map: Dict[str, bool] = {}
+_support_map: dict[str, bool] = {}
 
 
 def _support_reset_if_state_changed(st: tuple) -> None:
@@ -417,7 +417,7 @@ rotorItem = 0
 rotorRange = 0
 lastRotorItemIdInVD: str | None = None
 lastRotorItemInVDSaved = True
-_active_sequence: List[Tuple[str, str]] = []
+_active_sequence: list[tuple[str, str]] = []
 _seq_cache_key: tuple | None = None
 
 
@@ -433,13 +433,13 @@ def _rotor_conf():
 	return config.conf["brailleEssentials"]["rotor"]
 
 
-def _parse_csv(s: str) -> List[str]:
+def _parse_csv(s: str) -> list[str]:
 	if not s or not str(s).strip():
 		return []
 	return [x.strip() for x in str(s).replace(", ", ",").split(",") if x.strip()]
 
 
-def _merge_order_with_catalog(saved: Sequence[str]) -> List[str]:
+def _merge_order_with_catalog(saved: Sequence[str]) -> list[str]:
 	known = set(ROTOR_IDS)
 	out = [x for x in saved if x in known]
 	for id_ in ROTOR_IDS:
@@ -448,7 +448,7 @@ def _merge_order_with_catalog(saved: Sequence[str]) -> List[str]:
 	return out
 
 
-def _order_list_from_raw(order_raw: str) -> List[str]:
+def _order_list_from_raw(order_raw: str) -> list[str]:
 	s = str(order_raw).strip() if order_raw is not None else ""
 	parsed = _parse_csv(s) if s else []
 	if not parsed:
@@ -465,7 +465,7 @@ def _enabled_set_from_raw(enabled_raw: str) -> frozenset[str]:
 	return frozenset(x for x in parsed if x in known)
 
 
-def master_order_from_config() -> List[str]:
+def master_order_from_config() -> list[str]:
 	return _order_list_from_raw(str(_rotor_conf().get("itemOrder", "") or ""))
 
 
@@ -490,7 +490,7 @@ def refresh_active_sequence(build: bool = False) -> None:
 	_seq_cache_key = full_key
 	order = _order_list_from_raw(ors)
 	enabled = _enabled_set_from_raw(ens)
-	seq: List[Tuple[str, str]] = []
+	seq: list[tuple[str, str]] = []
 	for id_ in order:
 		if id_ not in enabled:
 			continue
@@ -540,7 +540,7 @@ def apply_focus_context(is_virtual_buffer: bool, plugin) -> None:
 	plugin.bindRotorGES()
 
 
-def active_sequence() -> List[Tuple[str, str]]:
+def active_sequence() -> list[tuple[str, str]]:
 	if not _active_sequence:
 		refresh_active_sequence()
 	return _active_sequence
@@ -604,7 +604,7 @@ def should_bind_full_rotor_gestures(rotor_id: RotorId | str) -> bool:
 	return s in FULL_ROTOR_GESTURE_IDS
 
 
-def format_config_order_and_enabled(order_ids: Sequence[str], checked: Sequence[bool]) -> Tuple[str, str]:
+def format_config_order_and_enabled(order_ids: Sequence[str], checked: Sequence[bool]) -> tuple[str, str]:
 	order_ids = list(order_ids)
 	checked = list(checked)
 	dv = RotorId.default.value
