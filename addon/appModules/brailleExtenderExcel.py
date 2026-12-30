@@ -8,7 +8,7 @@ import itertools
 import re
 from collections.abc import Generator, Iterable
 from enum import StrEnum, auto
-from typing import TYPE_CHECKING, Any, NamedTuple
+from typing import Any, NamedTuple
 
 import addonHandler
 import api
