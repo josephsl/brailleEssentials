@@ -994,8 +994,6 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		return self._cyclePreferredInputTable(1)
 
 	def _cyclePreferredInputTable(self, delta: int):
-		if addoncfg.noUnicodeTable:
-			return ui.message(_("NVDA 2017.3 or later is required to use this feature"))
 		addoncfg.loadPreferredTables()
 		if len(addoncfg.inputTables) < 2:
 			return ui.message(
@@ -1022,8 +1020,6 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		return self._cyclePreferredOutputTable(1)
 
 	def _cyclePreferredOutputTable(self, delta: int):
-		if addoncfg.noUnicodeTable:
-			return ui.message(_("NVDA 2017.3 or later is required to use this feature"))
 		addoncfg.loadPreferredTables()
 		if len(addoncfg.outputTables) < 2:
 			return ui.message(
