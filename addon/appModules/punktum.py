@@ -1,9 +1,11 @@
 # Unterstützung für "Punktum"
 
-import appModuleHandler
-import api
-import braille
 import threading
+
+import api
+import appModuleHandler
+import braille
+
 
 def setCursorAndClick(routingIndex):
 	braille.handler.routeTo(routingIndex)

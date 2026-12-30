@@ -17,12 +17,12 @@ import config
 import core
 import eventHandler
 import keyboardHandler
+import NVDAHelper
 from comtypes import COMError
 from comtypes.automation import BSTR
 from logHandler import log
 from scriptHandler import script
 from speech import speakMessage
-import NVDAHelper
 
 try:
 	from NVDAObjects.window.excel import convertAddressToLocal
@@ -37,10 +37,8 @@ except ImportError:
 
 
 from appModules.excel import AppModule as _NVDAExcelAppModule
-
 from globalPlugins.brailleEssentials import brailleapi
 from globalPlugins.brailleEssentials.common import addonName
-
 from NVDAObjects import NVDAObject
 from NVDAObjects.window.excel import ExcelCell
 
