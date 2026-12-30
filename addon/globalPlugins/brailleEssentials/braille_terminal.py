@@ -12,7 +12,8 @@ inside the same terminal. We patch caret handling to keep review tether and refr
 """
 
 import itertools
-from typing import Any, Callable
+from collections.abc import Callable
+from typing import Any
 
 import api
 import config
