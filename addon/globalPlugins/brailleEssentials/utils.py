@@ -23,18 +23,18 @@ from keyboardHandler import KeyboardInputGesture
 from logHandler import log
 
 addonHandler.initTranslation()
-import treeInterceptorHandler
 import unicodedata
-from . import brailleapi
+
+import treeInterceptorHandler
+
+from . import brailleapi, huc, volumehelper
+from .addoncfg import CHOICE_braille, CHOICE_speech, CHOICE_speechAndBraille
 from .common import (
 	INSERT_AFTER,
 	INSERT_BEFORE,
 	REPLACE_TEXT,
 	default_braille_table_file_for_cur_language,
 )
-from . import huc
-from . import volumehelper
-from .addoncfg import CHOICE_braille, CHOICE_speech, CHOICE_speechAndBraille
 
 get_mute = volumehelper.get_mute
 get_volume_level = volumehelper.get_volume_level

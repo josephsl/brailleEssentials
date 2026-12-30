@@ -25,7 +25,6 @@ import louis
 import louisHelper
 import nvwave
 import queueHandler
-
 import scriptHandler
 import speech
 import textInfos
@@ -43,48 +42,50 @@ except ImportError:
 	_user32 = winUser
 	_useWinBindings = False
 
-from . import brailleapi
-from . import addoncfg
-from . import advancedinput
-from . import autoscroll
-from . import huc
-from . import regionhelper
-from . import speechhistorymode
-from . import undefinedchars
-from .common import (
-	baseDir,
-	BRLEX_CELL_MASK_BY_METHOD,
-	BRLEX_DOT8_CELL_MASK,
-	CHOICE_tags,
-	RC_EMULATE_ARROWS_BEEP,
-	RC_EMULATE_ARROWS_SILENT,
+from . import (
+	addoncfg,
+	advancedinput,
+	autoscroll,
+	brailleapi,
+	huc,
+	regionhelper,
+	speechhistorymode,
+	undefinedchars,
 )
-from .documentformatting import (
-	format_config_font_attributes_report_braille,
-	format_config_indicates_spelling_braille,
-	get_method,
-	get_tags,
-	N_,
-	normalizeTextAlign,
-	normalize_report_key,
-	report_row_follows_nvda,
-	use_be_format_field_chrome,
-	alignment_method_shows_format_tags,
-)
-from .objectpresentation import getPropertiesBraille, selectedElementEnabled, update_NVDAObjectRegion
-from .onehand import process as processOneHandMode
 from .braille_table_chain import (
 	disable_additional_output_for_session,
 	get_liblouis_table_chain,
 	has_additional_output,
 )
+from .common import (
+	BRLEX_CELL_MASK_BY_METHOD,
+	BRLEX_DOT8_CELL_MASK,
+	RC_EMULATE_ARROWS_BEEP,
+	RC_EMULATE_ARROWS_SILENT,
+	CHOICE_tags,
+	baseDir,
+)
+from .documentformatting import (
+	N_,
+	alignment_method_shows_format_tags,
+	format_config_font_attributes_report_braille,
+	format_config_indicates_spelling_braille,
+	get_method,
+	get_tags,
+	normalize_report_key,
+	normalizeTextAlign,
+	report_row_follows_nvda,
+	use_be_format_field_chrome,
+)
+from .objectpresentation import getPropertiesBraille, selectedElementEnabled, update_NVDAObjectRegion
+from .onehand import process as processOneHandMode
 from .utils import (
-	log_exception_once,
+	get_control_type,
+	get_output_reason,
 	getCharFromValue,
 	getCurrentBrailleTables,
 	getTether,
-	get_control_type,
-	get_output_reason,
+	log_exception_once,
 )
 
 addonHandler.initTranslation()

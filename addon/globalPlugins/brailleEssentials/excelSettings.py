@@ -7,8 +7,7 @@ import addonHandler
 import config
 import gui
 import wx
-
-from appModules.brailleExtenderExcel import FormulaScope, SCOPE_LABELS, ScopeFormulaDisplay
+from appModules.brailleExtenderExcel import SCOPE_LABELS, FormulaScope, ScopeFormulaDisplay
 
 addonHandler.initTranslation()
 

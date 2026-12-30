@@ -12,11 +12,10 @@ import re
 
 import addonHandler
 import brailleTables
-import versionInfo
 import controlTypes
 import globalVars
 import languageHandler
-
+import versionInfo
 
 IS_CURRENT_NO = controlTypes.IsCurrent.NO
 

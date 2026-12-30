@@ -13,27 +13,24 @@ import scriptHandler
 import ui
 import wx
 
-from . import addoncfg
-from . import braille_table_chain
-from . import custom_braille_tables
-from . import utils
-from .common import POST_TABLE_NONE
+from . import addoncfg, braille_table_chain, custom_braille_tables, utils
 from .advancedinput import SettingsDlg as AdvancedInputModeDlg
-from .common import (
-	addonName,
-	punctuationSeparator,
-	RC_NORMAL,
-	nvdaVersionAtLeast,
-)
 from .autoscroll import SettingsDlg as AutoScrollDlg
+from .common import (
+	POST_TABLE_NONE,
+	RC_NORMAL,
+	addonName,
+	nvdaVersionAtLeast,
+	punctuationSeparator,
+)
 from .documentformatting import SettingsDlg as DocumentFormattingDlg
 from .excelSettings import SettingsDlg as ExcelDlg
-from .virtualDocumentSettings import SettingsDlg as VirtualDocumentDlg
 from .objectpresentation import SettingsDlg as ObjectPresentationDlg
 from .onehand import SettingsDlg as OneHandModeDlg
 from .rolelabels import SettingsDlg as RoleLabelsDlg
 from .speechhistorymode import SettingsDlg as SpeechHistorymodeDlg
 from .undefinedchars import SettingsDlg as UndefinedCharsDlg
+from .virtualDocumentSettings import SettingsDlg as VirtualDocumentDlg
 
 addonHandler.initTranslation()
 

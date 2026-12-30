@@ -6,7 +6,6 @@ import codecs
 import json
 import os
 from copy import deepcopy
-from logHandler import log
 
 import addonHandler
 import brailleTables
@@ -14,9 +13,10 @@ import config
 import gui
 import ui
 import wx
+from logHandler import log
 
 from . import brailleapi
-from .common import configDir, addonName
+from .common import addonName, configDir
 from .utils import getTextInBraille
 
 addonHandler.initTranslation()

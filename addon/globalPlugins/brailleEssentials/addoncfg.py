@@ -13,34 +13,35 @@ import configobj
 import globalVars
 import inputCore
 from logHandler import log
+
 from . import brailleapi
 from .common import (
-	configDir,
-	profilesDir,
-	MIN_AUTO_SCROLL_DELAY,
+	ADDON_ORDER_PROPERTIES,
 	DEFAULT_AUTO_SCROLL_DELAY,
-	MAX_AUTO_SCROLL_DELAY,
-	MIN_STEP_DELAY_CHANGE,
 	DEFAULT_STEP_DELAY_CHANGE,
+	MAX_AUTO_SCROLL_DELAY,
 	MAX_STEP_DELAY_CHANGE,
-	RC_NORMAL,
+	MIN_AUTO_SCROLL_DELAY,
+	MIN_STEP_DELAY_CHANGE,
 	RC_EMULATE_ARROWS_BEEP,
 	RC_EMULATE_ARROWS_SILENT,
-	CHOICE_none,
+	RC_NORMAL,
+	TAG_SEPARATOR,
+	CHOICE_disabled,
 	CHOICE_dot7,
 	CHOICE_dot8,
 	CHOICE_dots78,
-	CHOICE_tags,
-	CHOICE_likeSpeech,
-	CHOICE_disabled,
 	CHOICE_enabled,
-	ADDON_ORDER_PROPERTIES,
-	CHOICE_spacing,
+	CHOICE_likeSpeech,
 	CHOICE_linePad,
-	TAG_SEPARATOR,
+	CHOICE_none,
+	CHOICE_spacing,
+	CHOICE_tags,
+	configDir,
 	default_braille_table_file_for_cur_language,
+	profilesDir,
 )
-from .onehand import DOT_BY_DOT, ONE_SIDE, BOTH_SIDES
+from .onehand import BOTH_SIDES, DOT_BY_DOT, ONE_SIDE
 
 addonHandler.initTranslation()
 

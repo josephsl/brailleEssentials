@@ -5,13 +5,13 @@
 
 import json
 import os
-import gui
-import wx
 
 import addonHandler
 import config
 import controlTypes
+import gui
 import languageHandler
+import wx
 
 from . import brailleapi
 from .common import configDir

@@ -2,10 +2,10 @@
 # volumehelper.py
 # Borrowed from Tim Roberts => See https://mail.python.org/pipermail/python-win32/2014-March/013080.html
 from ctypes import POINTER
-from ctypes.wintypes import DWORD, BOOL
+from ctypes.wintypes import BOOL, DWORD
 
 import comtypes.client
-from comtypes import c_float, COMMETHOD, GUID, HRESULT, IUnknown, STDMETHOD
+from comtypes import COMMETHOD, GUID, HRESULT, STDMETHOD, IUnknown, c_float
 
 MMDeviceApiLib = GUID("{2FDAAFA3-7523-4F66-9957-9D5E7FE698F6}")
 IID_IMMDevice = GUID("{D666063F-1587-4E43-81F1-B948E807363F}")

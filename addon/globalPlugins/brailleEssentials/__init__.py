@@ -27,48 +27,49 @@ import subprocess
 import time
 from collections import OrderedDict
 
-import appModuleHandler
 import api
+import appModuleHandler
 import braille
 import config
 import globalCommands
 import globalPluginHandler
 import gui
 import inputCore
-import keyLabels
 import keyboardHandler
+import keyLabels
 import scriptHandler
-from scriptHandler import script
 import speech
 import tones
 import ui
 import virtualBuffers
 import vision
 from logHandler import log
+from scriptHandler import script
 
-from . import brailleapi
-from . import addoncfg
+from . import addoncfg, brailleapi
 
 config.conf.spec["brailleEssentials"] = addoncfg.getConfspec()
-from . import patches
-from . import rotor
-from . import soundmute
-from . import advancedinput
-from . import huc
-from . import documentformatting
-from . import objectpresentation
-from . import rolelabels
-from . import settings
-from . import tabledictionaries
-from . import undefinedchars
-from . import utils
+from . import (
+	advancedinput,
+	documentformatting,
+	huc,
+	objectpresentation,
+	patches,
+	rolelabels,
+	rotor,
+	settings,
+	soundmute,
+	tabledictionaries,
+	undefinedchars,
+	utils,
+)
 from .common import (
+	RC_EMULATE_ARROWS_BEEP,
+	RC_EMULATE_ARROWS_SILENT,
+	RC_NORMAL,
 	addonName,
 	addonVersion,
 	punctuationSeparator,
-	RC_NORMAL,
-	RC_EMULATE_ARROWS_BEEP,
-	RC_EMULATE_ARROWS_SILENT,
 )
 
 addonHandler.initTranslation()

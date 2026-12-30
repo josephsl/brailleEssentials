@@ -11,14 +11,14 @@ import gui
 import tones
 import ui
 import wx
-
 from logHandler import log
+
 from .common import (
-	MIN_AUTO_SCROLL_DELAY,
 	DEFAULT_AUTO_SCROLL_DELAY,
 	MAX_AUTO_SCROLL_DELAY,
-	MIN_STEP_DELAY_CHANGE,
 	MAX_STEP_DELAY_CHANGE,
+	MIN_AUTO_SCROLL_DELAY,
+	MIN_STEP_DELAY_CHANGE,
 )
 
 addonHandler.initTranslation()

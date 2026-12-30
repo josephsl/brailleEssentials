@@ -9,7 +9,8 @@ import wx
 addonHandler.initTranslation()
 import config
 import speech
-from .huc import unicodeBrailleToDescription, cellDescriptionsToUnicodeBraille
+
+from .huc import cellDescriptionsToUnicodeBraille, unicodeBrailleToDescription
 
 ONE_SIDE = "side"
 BOTH_SIDES = "sides"

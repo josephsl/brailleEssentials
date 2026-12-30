@@ -18,10 +18,8 @@ addonHandler.initTranslation()
 popupSettingsDialog = getattr(gui.mainFrame, "popupSettingsDialog", gui.mainFrame._popupSettingsDialog)
 import louis
 
-from . import addoncfg
-from . import braille_table_chain
+from . import addoncfg, braille_table_chain, huc
 from .common import configDir
-from . import huc
 
 TableDictEntry = namedtuple(
 	"TableDictEntry", ("opcode", "textPattern", "braillePattern", "direction", "comment")
@@ -165,7 +163,6 @@ def apply_dictionary_changes(type_: str, entries: list) -> bool:
 	if not save_dictionary(type_, entries):
 		return False
 	from .braille_tables import refresh_table_system
-
 	from .utils import refresh_braille_for_current_focus
 
 	refresh_table_system(apply_handlers=False)

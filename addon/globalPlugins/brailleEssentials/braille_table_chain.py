@@ -12,13 +12,12 @@ import brailleTables
 import config
 from logHandler import log
 
-from . import brailleapi
+from . import addoncfg, brailleapi
 from .common import (
 	POST_TABLE_NONE,
 	baseDir,
 	default_braille_table_file_for_cur_language,
 )
-from . import addoncfg
 
 BRAILLE_PATTERNS = "braille-patterns.cti"
 

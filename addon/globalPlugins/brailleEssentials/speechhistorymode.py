@@ -14,6 +14,7 @@ import speech
 import ui
 import wx
 from logHandler import log
+
 from . import brailleapi
 from .utils import log_exception_once
 

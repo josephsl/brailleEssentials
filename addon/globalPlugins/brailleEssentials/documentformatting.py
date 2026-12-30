@@ -18,20 +18,20 @@ from logHandler import log
 
 from . import brailleapi, regionhelper
 from .common import (
-	N_,
 	BRLEX_CELL_MASK_BY_METHOD,
-	CHOICE_none,
+	N_,
+	TAG_SEPARATOR,
+	CHOICE_disabled,
 	CHOICE_dot7,
 	CHOICE_dot8,
 	CHOICE_dots78,
-	CHOICE_tags,
+	CHOICE_enabled,
 	CHOICE_liblouis,
 	CHOICE_likeSpeech,
-	CHOICE_enabled,
-	CHOICE_disabled,
-	TAG_SEPARATOR,
 	CHOICE_linePad,
+	CHOICE_none,
 	CHOICE_spacing,
+	CHOICE_tags,
 )
 
 addonHandler.initTranslation()

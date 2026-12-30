@@ -16,10 +16,8 @@ import louis
 import wx
 from logHandler import log
 
-from . import addoncfg
-from . import huc
-from . import regionhelper
-from .utils import getCurrentBrailleTables, getTextInBraille, get_symbol_level
+from . import addoncfg, huc, regionhelper
+from .utils import get_symbol_level, getCurrentBrailleTables, getTextInBraille
 
 addonHandler.initTranslation()
 

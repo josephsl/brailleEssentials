@@ -8,8 +8,9 @@ Parts of code that need to be moved around during the restructuring can be tempo
 A function or class that ends up here will either be rewritten from scratch and moved to appropriate module or discarded in the future.
 """
 
-import versionInfo
 import re
+
+import versionInfo
 
 # From common.py:
 

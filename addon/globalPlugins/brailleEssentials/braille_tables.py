@@ -13,10 +13,7 @@ def refresh_table_system(*, apply_handlers: bool = False) -> None:
 	5. Rebuild the additional Liblouis output-pass cache
 	6. Optionally apply persisted active tables to braille handlers
 	"""
-	from . import addoncfg
-	from . import braille_table_chain
-	from . import custom_braille_tables
-	from . import tabledictionaries
+	from . import addoncfg, braille_table_chain, custom_braille_tables, tabledictionaries
 
 	custom_braille_tables.sync_nvda_registry(apply_handlers=False)
 	addoncfg.refresh_braille_tables_cache()

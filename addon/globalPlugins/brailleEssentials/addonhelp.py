@@ -15,9 +15,9 @@ import globalCommands
 import ui
 
 addonHandler.initTranslation()
-from . import addoncfg
-from . import utils
+from . import addoncfg, utils
 from .common import addonName, addonSummary, addonVersion, punctuationSeparator
+
 
 def show_gesture_reference(instance_gp: Any) -> None:
 	"""Show a browseable HTML summary of profile and keyboard bindings."""

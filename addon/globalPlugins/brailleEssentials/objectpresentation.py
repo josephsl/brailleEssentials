@@ -4,24 +4,23 @@
 # Copyright 2020-2027 Joseph Lee, Emil Hesmyr, André-Abush Clause, released under GPL.
 
 import re
-import gui
-import wx
 
 import addonHandler
 import buildVersion
 import config
 import controlTypes
+import gui
 import queueHandler
 import ui
+import wx
+from appModules.brailleExtenderExcel import EXCEL_CELLINFO, ExcelBrailleResult, getExcelFormulaDescription
 from logHandler import log
 from NVDAObjects.behaviors import ProgressBar
 
-from . import brailleapi
-from . import addoncfg
-from .common import N_, CHOICE_liblouis, CHOICE_none, ADDON_ORDER_PROPERTIES, IS_CURRENT_NO
-from .documentformatting import CHOICES_LABELS, get_report, LABELS_STATES
-from appModules.brailleExtenderExcel import EXCEL_CELLINFO, ExcelBrailleResult, getExcelFormulaDescription
-from .utils import get_output_reason, get_control_type
+from . import addoncfg, brailleapi
+from .common import ADDON_ORDER_PROPERTIES, IS_CURRENT_NO, N_, CHOICE_liblouis, CHOICE_none
+from .documentformatting import CHOICES_LABELS, LABELS_STATES, get_report
+from .utils import get_control_type, get_output_reason
 
 addonHandler.initTranslation()
 
