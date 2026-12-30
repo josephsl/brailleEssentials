@@ -621,7 +621,7 @@ def _ensureCurrentSegmentInList(
 def iterScopedBrailleSegments(
 	obj: NVDAObject,
 	window: list[EXCEL_CELLINFO] | None = None,
-) -> Generator[ScopedBrailleSegment, None, None]:
+) -> Generator[ScopedBrailleSegment]:
 	if not _scope().isRowOrColumn:
 		return
 	cellInfo: EXCEL_CELLINFO | None = getattr(obj, "excelCellInfo", None)
@@ -867,7 +867,7 @@ def _excelCellBrailleRegionsFromWindow(
 def excelCell_getBrailleRegions(
 	obj: ExcelCell,
 	review: bool = False,
-) -> Generator[ExcelCellBrailleRegion, None, None]:
+) -> Generator[ExcelCellBrailleRegion]:
 	window = _getScopedRangeWindow(obj, getattr(obj, "excelCellInfo", None))
 	if review or not isExcelWorksheetCell(obj) or not window:
 		if _originalExcelCellGetBrailleRegions is not None:
