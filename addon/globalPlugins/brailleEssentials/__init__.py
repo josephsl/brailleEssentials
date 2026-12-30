@@ -300,7 +300,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		item = self.submenu.Append(
 			wx.ID_ANY,
 			_("&Custom braille tables..."),
-			_("Add, remove, and edit your own Liblouis braille tables (NVDA 2024.3+)."),
+			_("Add, remove, and edit your own Liblouis braille tables."),
 		)
 		gui.mainFrame.sysTrayIcon.Bind(
 			wx.EVT_MENU,
