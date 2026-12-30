@@ -1,4 +1,3 @@
-# coding: utf-8
 # excelSettings.py
 # Part of BrailleExtender addon for NVDA
 # Copyright 2026 André-Abush Clause, released under GPL.

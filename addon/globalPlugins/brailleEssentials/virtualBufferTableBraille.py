@@ -1,4 +1,3 @@
-# coding: utf-8
 # virtualBufferTableBraille.py - Part of BrailleExtender addon for NVDA
 # Copyright 2026 André-Abush CLAUSE, released under GPL.
 """Show the current virtual-buffer table row on one braille line.

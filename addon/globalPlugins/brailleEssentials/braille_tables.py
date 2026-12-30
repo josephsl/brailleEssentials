@@ -1,4 +1,3 @@
-# coding: utf-8
 # braille_tables.py - Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # Copyright 2016-2027 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
 """Orchestrate custom tables, preferred lists, dictionaries, and the Liblouis chain."""

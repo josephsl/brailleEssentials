@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-# coding: utf-8
 import re
 
 _RE_CELL_DESC = re.compile(r"^[0-8]+$")

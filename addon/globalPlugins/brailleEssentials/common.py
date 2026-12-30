@@ -1,4 +1,3 @@
-# coding: utf-8
 # Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # Copyright 2016-2027 Dalen Bernaca, Joseph Lee, André-Abush CLAUSE, released under GPL.
 

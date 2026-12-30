@@ -1,4 +1,3 @@
-# coding: utf-8
 # volumehelper.py
 # Borrowed from Tim Roberts => See https://mail.python.org/pipermail/python-win32/2014-March/013080.html
 from ctypes import POINTER

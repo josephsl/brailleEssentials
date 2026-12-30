@@ -1,4 +1,3 @@
-# coding: utf-8
 # objectpresentation.py
 # Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # Copyright 2020-2027 Joseph Lee, Emil Hesmyr, André-Abush Clause, released under GPL.

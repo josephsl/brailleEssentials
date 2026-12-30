@@ -1,4 +1,3 @@
-# coding: utf-8
 # speechhistorymode.py
 # Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # Copyright 2021-2027 Joseph Lee, Emil Hesmyr, André-Abush Clause, released under GPL.
