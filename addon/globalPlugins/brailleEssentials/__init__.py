@@ -33,7 +33,6 @@ import braille
 import config
 import globalCommands
 import globalPluginHandler
-import globalVars
 import gui
 import inputCore
 import keyLabels

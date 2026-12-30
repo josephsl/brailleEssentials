@@ -3,7 +3,6 @@
 # Part of Braille Essentials (forked from BrailleExtender) Addon for NVDA
 # Copyright 2016-2027 Joseph Lee, André-Abush CLAUSE, released under GPL.
 
-import os
 import re
 from collections import OrderedDict
 from typing import Any
@@ -13,11 +12,7 @@ import braille
 import config
 import cursorManager
 import globalCommands
-import globalVars
-import languageHandler
-import queueHandler
 import ui
-from logHandler import log
 
 addonHandler.initTranslation()
 from . import addoncfg

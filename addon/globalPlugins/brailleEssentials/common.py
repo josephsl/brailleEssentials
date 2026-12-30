@@ -12,7 +12,6 @@ import re
 
 import addonHandler
 import brailleTables
-import config
 import versionInfo
 import controlTypes
 import globalVars
