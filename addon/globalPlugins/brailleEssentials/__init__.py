@@ -129,8 +129,8 @@ _REVERSE_SCROLL_EXCLUDED_BRAILLE_IDS = frozenset(
 # script_cellDescriptionsToChars    kb:nvda+alt+o
 # script_advancedInput              kb:nvda+windows+i
 # script_undefinedCharsDesc         kb:nvda+windows+u
-# script_switchInputBrailleTable    kb:shift+NVDA+i
-# script_switchOutputBrailleTable   kb:shift+NVDA+u
+# script_switchInputBrailleTable    kb:control+shift+NVDA+i
+# script_switchOutputBrailleTable   kb:control+shift+NVDA+u
 # script_currentBrailleTable        kb:shift+NVDA+p
 # script_reload_brailledisplay1     kb:nvda+j
 # script_reload_brailledisplay2     kb:nvda+shift+j
@@ -990,7 +990,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		description=_(
 			"Switch to the next Liblouis input table from your Braille Essentials list (including automatic selection)"
 		),
-		gesture="kb:shift+NVDA+i",
+		gesture="kb:control+shift+NVDA+i",
 	)
 	def script_switchInputBrailleTable(self, gesture):
 		return self._cyclePreferredInputTable(1)
@@ -1018,7 +1018,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		description=_(
 			"Switch to the next Liblouis output table from your Braille Essentials list (including automatic selection)"
 		),
-		gesture="kb:shift+NVDA+u",
+		gesture="kb:control+shift+NVDA+u",
 	)
 	def script_switchOutputBrailleTable(self, gesture):
 		return self._cyclePreferredOutputTable(1)
