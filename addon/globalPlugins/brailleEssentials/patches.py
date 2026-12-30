@@ -9,7 +9,7 @@ import re
 import struct
 import sys
 import time
-from typing import Any, Optional
+from typing import Any
 
 import addonHandler
 import api
@@ -184,7 +184,7 @@ def _queue_braille_scroll_line_speech() -> None:
 	queueHandler.queueFunction(queueHandler.eventQueue, sayCurrentLine)
 
 
-def _get_region_content_pos(region: Any, raw_pos: int, fallback_buffer: Optional[Any] = None) -> int:
+def _get_region_content_pos(region: Any, raw_pos: int, fallback_buffer: Any = None) -> int:
 	"""Return the content position corresponding to a raw text index in region."""
 	raw_to_content = getattr(region, "_rawToContentPos", None)
 	if not (isinstance(raw_to_content, list) and raw_to_content) and fallback_buffer is not None:
@@ -198,7 +198,7 @@ def _get_region_content_pos(region: Any, raw_pos: int, fallback_buffer: Optional
 	return max(0, raw_pos)
 
 
-def _get_region_content_size(region: Any, fallback_buffer: Optional[Any] = None) -> int:
+def _get_region_content_size(region: Any, fallback_buffer: Any = None) -> int:
 	"""Return the content length (end of line position) for a region."""
 	current_content = getattr(region, "_currentContentPos", None)
 	if (not isinstance(current_content, int) or current_content <= 0) and fallback_buffer is not None:
@@ -558,7 +558,7 @@ def _mark_selected_element(region) -> None:
 
 
 def _snap_cursor_to_initial_tab_cell(
-	region: Any, tab_spans: Optional[list[tuple[int, int]]] = None
+	region: Any, tab_spans: list[tuple[int, int]] | None = None
 ) -> None:
 	"""Snap region.cursorPos to the initial cell of an expanded tab if positioned on an intermediate space.
 

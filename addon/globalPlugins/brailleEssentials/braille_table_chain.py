@@ -4,7 +4,6 @@
 """Build and cache the Liblouis table chain (dictionaries, main table, additional output pass)."""
 
 import os
-from typing import Optional
 
 import api
 import appModuleHandler
@@ -92,7 +91,7 @@ def liblouis_paths_for_table(table_file: str, *, is_input: bool = False) -> list
 	return [primary, patterns]
 
 
-def get_configured_additional_output_file() -> Optional[str]:
+def get_configured_additional_output_file() -> str | None:
 	"""Configured additional output pass table file name, or ``None`` if disabled."""
 	configured = config.conf["brailleEssentials"]["postTable"]
 	if not configured or configured == POST_TABLE_NONE:
@@ -107,7 +106,7 @@ class _TableChainCache:
 	"""Runtime cache of Liblouis table paths; refreshed when settings or dictionaries change."""
 
 	def __init__(self) -> None:
-		self._additional_output_path: Optional[str] = None
+		self._additional_output_path: str | None = None
 		self._additional_output_disabled_for_session = False
 
 	def rebuild_additional_output_cache(self) -> None:
@@ -121,7 +120,7 @@ class _TableChainCache:
 	def has_additional_output(self) -> bool:
 		return self._additional_output_path is not None and not self._additional_output_disabled_for_session
 
-	def _resolve_additional_output_path(self) -> Optional[str]:
+	def _resolve_additional_output_path(self) -> str | None:
 		table_file = get_configured_additional_output_file()
 		if not table_file:
 			return None

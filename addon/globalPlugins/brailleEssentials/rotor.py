@@ -4,7 +4,7 @@
 # Copyright 2016-2027 Joseph Lee, André-Abush CLAUSE, released under GPL.
 
 from enum import StrEnum, auto
-from typing import Any, Dict, List, Optional, Sequence, Tuple, Final
+from typing import Any, Dict, List, Sequence, Tuple, Final
 
 import addonHandler
 import api
@@ -374,7 +374,7 @@ def _iter_probe_quick_nav(ti, rotor_id_str: str) -> bool:
 	return True
 
 
-_support_state: Optional[tuple] = None
+_support_state: tuple | None = None
 _support_map: Dict[str, bool] = {}
 
 
@@ -415,10 +415,10 @@ def quick_nav_supported_in_document(ti, rotor_id_str: str) -> bool:
 
 rotorItem = 0
 rotorRange = 0
-lastRotorItemIdInVD: Optional[str] = None
+lastRotorItemIdInVD: str | None = None
 lastRotorItemInVDSaved = True
 _active_sequence: List[Tuple[str, str]] = []
-_seq_cache_key: Optional[tuple] = None
+_seq_cache_key: tuple | None = None
 
 
 def clear_rotor_sequence_caches() -> None:
@@ -524,7 +524,7 @@ def apply_focus_context(is_virtual_buffer: bool, plugin) -> None:
 		rotorItem = 0
 	_seq_cache_key = None
 	will_restore = False
-	restore_vd: Optional[str] = None
+	restore_vd: str | None = None
 	if lastRotorItemInVDSaved and is_virtual_buffer:
 		will_restore = True
 		restore_vd = lastRotorItemIdInVD
@@ -579,7 +579,7 @@ def clamp_rotor_index() -> None:
 
 def advance_rotor(delta: int) -> str:
 	global rotorItem
-	preserve_id: Optional[str] = None
+	preserve_id: str | None = None
 	if _active_sequence and 0 <= rotorItem < len(_active_sequence):
 		preserve_id = _active_sequence[rotorItem][0]
 	refresh_active_sequence(build=True)
