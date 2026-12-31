@@ -684,7 +684,6 @@ def excelCellAt(focusCell: ExcelCell, row: int, column: int) -> ExcelCell | None
 			excelWindowObject=focusCell.excelWindowObject,
 			excelCellObject=cellPosition,
 		)
-		cellObj.excelCellInfo
 		return cellObj
 	except (AttributeError, COMError):
 		return None
