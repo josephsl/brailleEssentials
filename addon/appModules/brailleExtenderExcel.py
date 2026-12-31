@@ -17,17 +17,16 @@ import core
 import eventHandler
 import keyboardHandler
 import NVDAHelper
+from appModules.excel import AppModule as _NVDAExcelAppModule
 from comtypes import COMError
 from comtypes.automation import BSTR
-from logHandler import log
-from scriptHandler import script
-from speech import speakMessage
-from NVDAObjects.window.excel import convertAddressToLocal
-from appModules.excel import AppModule as _NVDAExcelAppModule
 from globalPlugins.brailleEssentials import brailleapi
 from globalPlugins.brailleEssentials.common import addonName
+from logHandler import log
 from NVDAObjects import NVDAObject
-from NVDAObjects.window.excel import ExcelCell
+from NVDAObjects.window.excel import ExcelCell, convertAddressToLocal
+from scriptHandler import script
+from speech import speakMessage
 
 addonHandler.initTranslation()
 
