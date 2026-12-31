@@ -1456,7 +1456,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self.autoTest_type = len(self.autoTest_tests) - 1
 		self.autoTest_charPtr = self.autoTest_cellPtr = 0
 		self.showAutoTest()
-		speech.speakMessage(_("Auto test type %d" % self.autoTest_type))
+		speech.speakMessage(_("Auto test type %d") % self.autoTest_type)
 
 	@script(description=_("Switch to the next braille cell test pattern"))
 	def script_autoTestNext(self, gesture):
@@ -1466,7 +1466,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 			self.autoTest_type = 0
 		self.autoTest_charPtr = self.autoTest_cellPtr = 0
 		self.showAutoTest()
-		speech.speakMessage(_("Auto test type %d" % self.autoTest_type))
+		speech.speakMessage(_("Auto test type %d") % self.autoTest_type)
 
 	@script(
 		description=_(
