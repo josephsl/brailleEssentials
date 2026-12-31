@@ -19,7 +19,6 @@ from .common import (
 	POST_TABLE_NONE,
 	RC_NORMAL,
 	addonName,
-	nvdaVersionAtLeast,
 	punctuationSeparator,
 )
 from .documentformatting import SettingsDlg as DocumentFormattingDlg
