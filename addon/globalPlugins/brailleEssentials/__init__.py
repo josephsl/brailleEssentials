@@ -1044,11 +1044,15 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 		inTable = utils.get_braille_table_display_name(utils.getActiveInputTableForSwitch(), is_input=True)
 		ouTable = utils.get_braille_table_display_name(utils.getActiveOutputTableForSwitch(), is_input=False)
 		if ouTable == inTable:
-			braille.handler.message(_("I⣿O:{I}").format(I=inTable, O=ouTable))
-			speech.speakMessage(_("Input and output: {I}.").format(I=inTable, O=ouTable))
+			ui.message(
+				_("Input and output: {I}.").format(I=inTable, O=ouTable),
+				brailleText=_("I⣿O:{I}").format(I=inTable, O=ouTable)
+			)
 		else:
-			braille.handler.message(_("I:{I} ⣿ O: {O}").format(I=inTable, O=ouTable))
-			speech.speakMessage(_("Input: {I}; Output: {O}").format(I=inTable, O=ouTable))
+			ui.message(
+				_("Input: {I}; Output: {O}").format(I=inTable, O=ouTable),
+				brailleText=_("I:{I} ⣿ O: {O}").format(I=inTable, O=ouTable)
+			)
 
 	@script(
 		description=_(
