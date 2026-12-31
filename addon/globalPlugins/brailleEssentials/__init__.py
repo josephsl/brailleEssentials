@@ -877,9 +877,8 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
 
 	@staticmethod
 	def clearMessageFlash():
-		if config.conf["braille"]["messageTimeout"] != 0:
-			if braille.handler.buffer is braille.handler.messageBuffer:
-				braille.handler._dismissMessage()
+		if config.conf["braille"]["messageTimeout"] != 0 and braille.handler.buffer is braille.handler.messageBuffer:
+			braille.handler._dismissMessage()
 
 	@script(
 		description=_("Show a browseable summary of braille profile gestures and add-on keyboard shortcuts")
