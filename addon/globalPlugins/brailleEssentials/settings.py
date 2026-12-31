@@ -63,16 +63,15 @@ class GeneralDlg(gui.settingsDialogs.SettingsPanel):
 		self.speakScroll.SetSelection(
 			list(addoncfg.focusOrReviewChoices.keys()).index(config.conf["brailleEssentials"]["speakScroll"])
 		)
-		if nvdaVersionAtLeast(2025, 1):
-			sHelper.addItem(
-				wx.StaticText(
-					self,
-					label=_(
-						"NVDA 2025.1+ also has a global braille option, “Speak when navigating by line or paragraph”. "
-						"Disable that NVDA option if you hear duplicate line announcements."
-					),
-				)
+		sHelper.addItem(
+			wx.StaticText(
+				self,
+				label=_(
+					"Note: NVDA also has a global braille option, “Speak when navigating by line or paragraph”. "
+					"Disable that NVDA option if you hear duplicate line announcements."
+				),
 			)
+		)
 
 		# Translators: label of a dialog.
 		self.skipBlankLinesScroll = sHelper.addItem(
