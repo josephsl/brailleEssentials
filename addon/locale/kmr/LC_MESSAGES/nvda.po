@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-31 01:23+0000\n"
-"PO-Revision-Date: 2026-12-31 01:25\n"
+"POT-Creation-Date: 2027-01-01 22:42+0000\n"
+"PO-Revision-Date: 2027-01-01 22:43\n"
 "Last-Translator: \n"
 "Language-Team: Kurmanji (Kurdish)\n"
 "Language: kmr_TR\n"
@@ -53,7 +53,7 @@ msgstr "alternatîf, bişkojkên tîrên çep û rast bi bîp teqlîd bike"
 
 #: addon\globalPlugins\brailleEssentials\addoncfg.py:81
 msgid "alternative, emulate left and right arrow keys silently"
-msgstr "alternatîf, bişkojkên tîrên çep û rastê yên bêdeng teqlîd bike"
+msgstr "alternatîf, bişkojkên tîrên çep û rast bi bêdengî teqlîd bike"
 
 #: addon\globalPlugins\brailleEssentials\addoncfg.py:119
 msgid "last known"
@@ -133,7 +133,7 @@ msgstr "Lêbelê, hûn hîn jî dikarin di diyaloga \"Jestên Têketinê\" de (d
 
 #: addon\globalPlugins\brailleEssentials\addonhelp.py:147
 msgid "Add-on gestures on the system keyboard"
-msgstr "Jestên zêdekirî li ser klavyeya pergalê"
+msgstr "Jestên pêvekê li ser klavyeya pergalê"
 
 #: addon\globalPlugins\brailleEssentials\addonhelp.py:169
 #, python-format
@@ -143,7 +143,7 @@ msgstr "%s: jest"
 #: addon\globalPlugins\brailleEssentials\addonhelp.py:179
 #, python-format
 msgid "Emulates pressing %s on the system keyboard"
-msgstr "Li klavyeya sîstemê wekî li bişkoka %s pêlbûyî dike"
+msgstr "Pêlkirina %s li ser klavyeya pergalê teqlîd dike"
 
 #: addon\globalPlugins\brailleEssentials\addonhelp.py:186
 msgid "description currently unavailable for this shortcut"
@@ -151,7 +151,7 @@ msgstr "ravekirin ji bo vê kurtebirê niha ne berdest e"
 
 #: addon\globalPlugins\brailleEssentials\addonhelp.py:205
 msgid "caps lock"
-msgstr "bişkoka miftekirinê"
+msgstr "caps lock"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:190
 msgid "Any (all tables)"
@@ -168,7 +168,7 @@ msgstr "Ferhenga moda têketinê ya pêşketî"
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:210
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:183
 msgid "Dictionary &entries"
-msgstr "Ferheng &têketin"
+msgstr "&Têketinên ferhengê"
 
 #. Translators: The label for a column in dictionary entries list used
 #. to identify comments for the entry.
@@ -219,7 +219,7 @@ msgstr "&Tomar bike"
 #. dictionariy dialog to open dictionary file in an editor.
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:257
 msgid "&Open the dictionary file in an editor"
-msgstr "Pelê ferhengê di edîtorekî de veke"
+msgstr "Pelê ferhengê di edîtorekî de &veke"
 
 #. Translators: The label for a button in advanced input mode
 #. dictionariy dialog to reload dictionary.
@@ -231,7 +231,7 @@ msgstr "&Ferhengê ji nû ve bar bike"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:277
 msgid "Don't get tired, this entry already exists!"
-msgstr "Netirsin, ev nivîs jixwe heye!"
+msgstr "Xwe newestînin, ev têketin jixwe heye!"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:281
 #, python-brace-format
@@ -241,7 +241,7 @@ msgstr "Kurtenivîsa \"{abreviation}\" ji bo \"{replacement}\" hatiye bikaranîn
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:302
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:288
 msgid "Add Dictionary Entry"
-msgstr "Têketinê Ferhengê lê zêdeke"
+msgstr "Têketina Ferhengê lê zêde bike"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:313
 msgid "Please select an entry first"
@@ -255,7 +255,7 @@ msgstr "Pel hîn tune ye"
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:370
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:370
 msgid "Edit Dictionary Entry"
-msgstr "Têketinê ferhengê sererastke"
+msgstr "Têketina ferhengê sererast bike"
 
 #. Translators: This is a label for an edit field in add dictionary
 #. entry dialog.
@@ -288,7 +288,7 @@ msgstr "Moda têketina pêşketî"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:428
 msgid "E&xit the advanced input mode after typing one pattern"
-msgstr "Piştî nivîsandina şablonekê ji moda têketina pêşketî derkeve"
+msgstr "Piştî nivîsandina şablonekê ji moda têketina pêşketî &derkeve"
 
 #: addon\globalPlugins\brailleEssentials\advancedinput.py:434
 msgid "&Escape character for Unicode values input"
@@ -297,7 +297,7 @@ msgstr "Karaktera &Escape ji bo têketina nirxên Unicode"
 #: addon\globalPlugins\brailleEssentials\autoscroll.py:154
 #, python-brace-format
 msgid "{delay} ms"
-msgstr ""
+msgstr "{delay} ms"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\autoscroll.py:172
@@ -307,7 +307,7 @@ msgstr "Gerandina otomatîk"
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\autoscroll.py:178
 msgid "Autoscroll &delay for the active braille display (ms):"
-msgstr "&Delaykirina otomatîk ji bo dîmendera braille ya çalak (ms):"
+msgstr "&Derengiya gerandina otomatîk ji bo dîmendera braille ya çalak (ms):"
 
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\autoscroll.py:187
@@ -322,7 +322,7 @@ msgstr "&Derengiyê li gorî naverokê biguherîne"
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\autoscroll.py:200
 msgid "Always ignore &blank line"
-msgstr "Her tim rêza vala paşguh bike"
+msgstr "Her tim rêza &vala paşguh bike"
 
 #. Translators: no custom braille table selected for input or output.
 #: addon\globalPlugins\brailleEssentials\custom_braille_tables.py:109
@@ -356,7 +356,7 @@ msgstr "etîket"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:92
 msgid "Pad display line (blanks)"
-msgstr "Xeta nîşandana panelê (valahî)"
+msgstr "Rêza dîmenderê dagire (valahî)"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:102
 msgid "bold"
@@ -412,7 +412,7 @@ msgstr "hevrêzkirina belavkirî"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:115
 msgid "justified alignment"
-msgstr "hevrêzkirina mafdar"
+msgstr "hevrêzkirina ji her du aliyan"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:116
 msgid "left alignment"
@@ -453,12 +453,12 @@ msgstr "ne çalak e"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:142
 msgid "Spelling and grammar e&rrors"
-msgstr "Xeletiyên rastnivîsîn û rêzimanê"
+msgstr "&Xeletiyên rastnivîsîn û rêzimanê"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:304
 #, python-brace-format
 msgid "{}: {}"
-msgstr ""
+msgstr "{}: {}"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:663
@@ -467,7 +467,7 @@ msgstr "Rêbaza Formatkirinê"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:674
 msgid "For each item, choose how it is shown in braille (nothing, Liblouis, dots 7–8, tags, …). For alignment, you can use nothing, pad the line with blanks, dots 7 / 8 / 7+8 on the line, or tags."
-msgstr "Ji bo her tiştî, hilbijêre ka ew çawa bi braille tê nîşandan (tiştek, Liblouis, xalên 7–8, tag, …). Ji bo hevrêzkirinê, tu dikarî tiştekî bikar bînî, xetê bi valahiyan tijî bikî, xalên 7 / 8 / 7+8 li ser xetê, an tagan."
+msgstr "Ji bo her tiştî, hilbijêre ka ew çawa bi braille tê nîşandan (netişt, Liblouis, xalên 7–8, etîket, …). Ji bo hevrêzkirinê, tu dikarî netişt, dagirtina rêzê bi valahiyan, xalên 7 / 8 / 7+8 li ser rêzê, an etîketan bikar bînî."
 
 #. --- Spelling and grammar ---
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:690
@@ -490,7 +490,7 @@ msgstr "Şêwazkirina tîpan (stûr, îtalîk, …)"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:698
 msgid "B&old:"
-msgstr "Hesabî:"
+msgstr "&Stûr:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:700
 msgid "&Italic:"
@@ -502,7 +502,7 @@ msgstr "&Binxetkirin:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:704
 msgid "Strike&through:"
-msgstr "Xêzkirin û derbaskirin:"
+msgstr "&Serxêzkirî:"
 
 #. --- Semantic emphasis / highlight ---
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:708
@@ -511,15 +511,15 @@ msgstr "Tekez û ronîkirin"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:709
 msgid "Strong e&mphasis:"
-msgstr "Tesbîtkirina bihêz:"
+msgstr "&Tekeziya xurt:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:711
 msgid "E&mphasised text:"
-msgstr "Nivîsa bi girîngî hatiye zêdekirin:"
+msgstr "&Nivîsa tekezkirî:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:713
 msgid "Mar&ked (highlighted):"
-msgstr "Nîşankirî (ronîkirî):"
+msgstr "Nîşan&kirî (ronîkirî):"
 
 #. --- Subscript / superscript ---
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:717
@@ -528,11 +528,11 @@ msgstr "Jêrnivîs û sernivîs"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:718
 msgid "Su&bscripts:"
-msgstr "Jêrnivîs:"
+msgstr "&Jêrnivîs:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:720
 msgid "Su&perscripts:"
-msgstr "Sernivîs:"
+msgstr "Se&rnivîs:"
 
 #. --- Alignment (subset of methods) ---
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:724
@@ -545,7 +545,7 @@ msgstr "&Çep / destpêk:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:729
 msgid "C&entered:"
-msgstr "C&et kir:"
+msgstr "Nav&endkirî:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:730
 msgid "&Right:"
@@ -553,12 +553,12 @@ msgstr "&rastê:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:731
 msgid "&Justified:"
-msgstr "&dualî spartî:"
+msgstr "Ji her &du aliyan hevrêzkirî:"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:787
 msgid "Customize formatting tags"
-msgstr "Etîketên formatkirinê xweş bike"
+msgstr "Etîketên formatkirinê taybet bike"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:794
 msgid "&Formatting"
@@ -587,15 +587,15 @@ msgstr "Formatkirina rêzê li gorî rêzê pêvajoyê bike"
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:860
 #, python-brace-format
 msgid "{label}:"
-msgstr ""
+msgstr "{label}:"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:864
 msgid "Le&vel of items in a nested list"
-msgstr "Asta&hêmanan di lîsteyekê de"
+msgstr "Asta &hêmanan di lîsteyeke hundirîn de"
 
 #: addon\globalPlugins\brailleEssentials\documentformatting.py:869
 msgid "Met&hods..."
-msgstr "Rêbaz û rêbaz..."
+msgstr "Rê&baz..."
 
 #: addon\globalPlugins\brailleEssentials\excelSettings.py:17
 #: addon\appModules\brailleExtenderExcel.py:60
@@ -613,7 +613,7 @@ msgstr "Tenê nirx (bê formul)"
 #. Translators: title of the Excel category in Braille Extender settings.
 #: addon\globalPlugins\brailleEssentials\excelSettings.py:25
 msgid "Excel"
-msgstr ""
+msgstr "Excel"
 
 #: addon\globalPlugins\brailleEssentials\excelSettings.py:26
 msgid "Choose how Microsoft Excel cells and formulas appear on the braille display."
@@ -621,7 +621,7 @@ msgstr "Hilbijêre ka xane û formulên Microsoft Excel çawa li ser dîmendera 
 
 #: addon\globalPlugins\brailleEssentials\excelSettings.py:32
 msgid "Report cell &formulas in braille"
-msgstr "Raporkirina xane û formulan bi braille"
+msgstr "&Formulên şaneyan bi braille ragihîne"
 
 #: addon\globalPlugins\brailleEssentials\excelSettings.py:37
 msgid "Braille &view:"
@@ -659,7 +659,7 @@ msgstr "nav"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:33
 msgid "value"
-msgstr "giranî"
+msgstr "nirx"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:34
 msgid "state"
@@ -700,12 +700,12 @@ msgstr "nivîsa koordînatên şaneyê"
 #. Translators: Displayed in braille for a multi select list.
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:239
 msgid "mslst"
-msgstr ""
+msgstr "mslst"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:379
 msgid "Order Properties"
-msgstr "Taybetmendiyên Siparîşê"
+msgstr "Rêzkirina Taybetmendiyan"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:385
 msgid "Properties"
@@ -713,7 +713,7 @@ msgstr "Taybetmendî"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:390
 msgid "Move &up"
-msgstr "Derketina jor"
+msgstr "Bibe &jor"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:392
 msgid "Move &down"
@@ -725,7 +725,7 @@ msgstr "Vegerîne bo rêza xwerû ya &NVDA"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:399
 msgid "Reset to the &default add-on order"
-msgstr "Vegerîne ser rêza pêvekên &xwerû"
+msgstr "Vegerîne rêza &xwerû ya pêvekê"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:442
 msgid "after"
@@ -757,7 +757,7 @@ msgstr "çalakkirî, bi karanîna ⣿ barekî pêşketinê nîşan bide"
 
 #: addon\globalPlugins\brailleEssentials\objectpresentation.py:501
 msgid "Report background progress bars:"
-msgstr "Raportê barên pêşketina paşerojê:"
+msgstr "Barên pêşveçûnê yên paşxaneyê rapor bike:"
 
 #: addon\globalPlugins\brailleEssentials\onehand.py:19
 msgid "Fill a cell in two stages using one side only"
@@ -791,12 +791,12 @@ msgstr "&Rêbaza Têketinê"
 #. Translators: Brailled when text contains a draft comment.
 #: addon\globalPlugins\brailleEssentials\patches.py:1064
 msgid "drft cmnt"
-msgstr ""
+msgstr "drft cmnt"
 
 #. Translators: Brailled when text contains a resolved comment.
 #: addon\globalPlugins\brailleEssentials\patches.py:1067
 msgid "rslvd cmnt"
-msgstr ""
+msgstr "rslvd cmnt"
 
 #. Translators: Brailled when text contains a generic comment.
 #: addon\globalPlugins\brailleEssentials\patches.py:1070
@@ -815,11 +815,11 @@ msgstr "Etîketên rolê"
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:34
 msgid "Use custom braille &role labels"
-msgstr "Etîketên &rolê yên Braille yên xwerû bikar bînin"
+msgstr "Etîketên &rolê yên braille yên taybet bikar bîne"
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:38
 msgid "Role cate&gory:"
-msgstr "Kategoriya rolê:"
+msgstr "&Kategoriya rolê:"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:40
@@ -854,16 +854,16 @@ msgstr "&Vê etîketa rolê ji nû ve saz bike"
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:57
 msgid "Reset a&ll role labels"
-msgstr "Hemû etîketên rolan ji nû ve vesaz bike"
+msgstr "&Hemû etîketên rolan ji nû ve vesaz bike"
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:93
 #, python-format
 msgid ": %s"
-msgstr ""
+msgstr ": %s"
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:142
 msgid "You have no customized role labels."
-msgstr "Tu etîketên rolên te yên xwerû nînin."
+msgstr "Tu etîketên rolan ên taybetkirî nînin."
 
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:143
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:150
@@ -873,7 +873,7 @@ msgstr "Etîketên rolan ji nû ve vesaz bike"
 #: addon\globalPlugins\brailleEssentials\rolelabels.py:146
 #, python-format
 msgid "You have %d customized role labels defined. Do you want to reset all labels?"
-msgstr "Te %d etîketên rolên xwerû destnîşan kirine. Ma tu dixwazî hemû etîketan ji nû ve saz bikî?"
+msgstr "Te %d etîketên rolan ên taybetkirî destnîşan kirine. Ma tu dixwazî hemû etîketan ji nû ve saz bikî?"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:71
 msgid "Default"
@@ -893,7 +893,7 @@ msgstr "Navîgasyona objeyan"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:75
 msgid "Review cursor"
-msgstr "Nirxandina nîşankerê"
+msgstr "Nîşankera nirxandinê"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:76
 msgid "Links"
@@ -941,7 +941,7 @@ msgstr "Lîste"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:88
 msgid "List items"
-msgstr "Lîsteya tiştan"
+msgstr "Hêmanên lîsteyê"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:89
 msgid "Images and graphics"
@@ -949,7 +949,7 @@ msgstr "Wêne û grafîk"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:90
 msgid "Quotations"
-msgstr "Gotinên"
+msgstr "Jêgirtin"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:91
 msgid "Buttons"
@@ -961,7 +961,7 @@ msgstr "Meydanên forman"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:93
 msgid "Edit fields"
-msgstr "Qadan biguherîne"
+msgstr "Qadên sererastkirinê"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:94
 msgid "Radio buttons"
@@ -977,7 +977,7 @@ msgstr "Qutîyên kontrolê"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:97
 msgid "Toggle buttons"
-msgstr "Bişkokên vemirandinê"
+msgstr "Bişkokên guhêrbar"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:98
 msgid "Text blocks (not links)"
@@ -989,7 +989,7 @@ msgstr "Çarçove"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:100
 msgid "Separators"
-msgstr "Veqetîneran"
+msgstr "Veqetîner"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:101
 msgid "Embedded objects"
@@ -1001,7 +1001,7 @@ msgstr "Notên Agahiyan"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:104
 msgid "Articles"
-msgstr "Mîhrîcan"
+msgstr "Gotar"
 
 #: addon\globalPlugins\brailleEssentials\rotor.py:105
 msgid "Groupings"
@@ -1076,34 +1076,34 @@ msgstr "Bicîhanîna taybetmendiyê di pêşveçûnê de ye. Spas ji bo sebira w
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:472
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:481
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:490
-#: addon\globalPlugins\brailleEssentials\__init__.py:1598 buildVars.py:21
+#: addon\globalPlugins\brailleEssentials\__init__.py:1597 buildVars.py:21
 msgid "Braille Essentials"
-msgstr "Pêdiviyên Braille"
+msgstr "Braille Essentials"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:58
 msgid "Say current line while &scrolling in:"
-msgstr "Dema ku hûn diçin hundir, rêza niha bibêjin:"
+msgstr "Dema &gerandinê de rêza heyî bibêje di:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:69
 msgid "Note: NVDA also has a global braille option, “Speak when navigating by line or paragraph”. Disable that NVDA option if you hear duplicate line announcements."
-msgstr ""
+msgstr "Nîşe: Di NVDA de vebijarkeke gerdûnî ya braille jî heye, “Dema li gorî rêz an paragrafê digerin bipeyivin”. Heke hûn ragihandina rêzan du caran dibihîzin, wê vebijarka NVDA neçalak bikin."
 
 #: addon\globalPlugins\brailleEssentials\settings.py:77
 msgid "S&kip blank lines during text scrolling"
-msgstr "Di dema gerandina nivîsê de xetên vala biqedîne"
+msgstr "Di dema gerandina nivîsê de ji ser rêzên vala &bazde"
 
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:82
 msgid "Smart Caps Loc&k"
-msgstr "Lokkirina Bişkokên Jîr"
+msgstr "Caps Loc&k a jîr"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:87
 msgid "Speech i&nterrupt for unknown gestures"
-msgstr "Ji bo tevgerên nenas axaftinê qut dike"
+msgstr "Ji bo jestên &nenas axaftinê qut bike"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:95
 msgid "When speech is off, also &mute NVDA sounds (beeps, error and mode sounds)"
-msgstr ""
+msgstr "Dema axaftin girtî ye, dengên NVDA jî &bêdeng bike (bîp, dengên çewtî û modê)"
 
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:101
@@ -1112,15 +1112,15 @@ msgstr "Reftara rêkirina nîşankeran di &zeviyên sererastkirinê de:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:120
 msgid "Automatically switch to review mode in &terminal windows (cmd, bash, PuTTY, PowerShell Maxima…)"
-msgstr ""
+msgstr "Di pencereyên &termînalê de bixweber derbasî moda nirxandinê bibe (cmd, bash, PuTTY, PowerShell Maxima…)"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:128
 msgid "Announce &volume changes:"
-msgstr "Guhertinên dengî ragihîne: &Guhertinên dengî ragihîne:"
+msgstr "&Guhertinên asta deng ragihîne:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:140
 msgid "Announce m&odifier key presses:"
-msgstr "Pêlkirinên bişkokên m&odifier ragihîne:"
+msgstr "Pêlkirinên bişk&okên guherker ragihîne:"
 
 #. Translators: label of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:149
@@ -1129,15 +1129,15 @@ msgstr "Ji bo bişkokên guherker &bîp lê bide"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:155
 msgid "&Right margin on cells for the active braille display"
-msgstr "&Qarna rastê li ser şaneyan ji bo dîmendera braille ya çalak"
+msgstr "&Marjîna rastê li ser şaneyan ji bo dîmendera braille ya çalak"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:165
 msgid "Braille &keyboard configuration:"
-msgstr "Mîhengkirina Braille û klavyeyê:"
+msgstr "Mîhengkirina &klavyeya braille:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:171
 msgid "&Reverse forward and back scroll buttons"
-msgstr "Bişkokên gerokê yên pêş û paşve &vegerînin"
+msgstr "Bişkokên gerandinê yên pêş û paş bere&vajî bike"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:176
 msgid "&Primary favorite display (reload with NVDA+J):"
@@ -1151,7 +1151,7 @@ msgstr "&Duyemîn nîşandana bijare (bi NVDA+Shift+J ji nû ve bar bike):"
 #: addon\globalPlugins\brailleEssentials\settings.py:232
 #: addon\globalPlugins\brailleEssentials\settings.py:552
 msgid "Add custom braille table"
-msgstr "Tabloya Braille ya xwerû lê zêde bike"
+msgstr "Tabloya braille ya taybet lê zêde bike"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:242
 msgid "Copy from an existing table"
@@ -1171,19 +1171,19 @@ msgstr "&Tabloya ji bo kopîkirinê:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:267
 msgid "NVDA registers braille tables as .utb, .ctb, or occasionally .tbl. Copying keeps the source extension. The list includes built-in tables, tables from other add-ons, and your Braille Extender custom tables—use Copy to clone a table you already manage. An empty table is created as .utb, or as .ctb if you mark it contracted."
-msgstr "NVDA tabloyên braille wekî .utb, .ctb, an carinan .tbl tomar dike. Kopîkirin dirêjkirina çavkaniyê diparêze. Lîste tabloyên çêkirî, tabloyên ji pêvekên din, û tabloyên xwerû yên Braille Extender-a we vedihewîne - ji bo klona tabloyek ku hûn berê birêve dibin, Kopîkirinê bikar bînin. Tabloyek vala wekî .utb, an jî wekî .ctb tê çêkirin ger hûn wê wekî kurtkirî nîşan bikin."
+msgstr "NVDA tabloyên braille wekî .utb, .ctb, an carinan .tbl tomar dike. Kopîkirin dirêjkirina çavkaniyê diparêze. Lîste tabloyên çêkirî, tabloyên ji pêvekên din, û tabloyên taybet ên Braille Extender-a we vedihewîne - ji bo klonkirina tabloyek ku hûn berê birêve dibin, Kopîkirinê bikar bînin. Tabloyek vala wekî .utb, an jî wekî .ctb tê çêkirin ger hûn wê wekî kurtkirî nîşan bikin."
 
 #: addon\globalPlugins\brailleEssentials\settings.py:319
 msgid "&Display name:"
-msgstr "&Navê nîşankirinê:"
+msgstr "&Navê nîşandanê:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:321
 msgid "Con&tracted braille"
-msgstr "Braille ya kurtkirî"
+msgstr "Braille ya &kurtkirî"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:323
 msgid "&Input table"
-msgstr "Tabloya &Ketinê"
+msgstr "Tabloya Tê&ketinê"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:325
 msgid "&Output table"
@@ -1192,23 +1192,23 @@ msgstr "&Tabloya Derketinê"
 #. Translators: title of a dialog opened from the Braille Extender submenu or Braille tables settings.
 #: addon\globalPlugins\brailleEssentials\settings.py:347
 msgid "Custom braille tables"
-msgstr "Tabloyên Braille yên xwerû"
+msgstr "Tabloyên braille yên taybet"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:376
 msgid "Choose which custom table to use here. They do not appear in NVDA Braille settings. Select None to use your usual NVDA tables instead."
-msgstr "Li vir hilbijêre ka kîjan tabloya xwerû dê were bikar anîn. Ew di mîhengên Braille yên NVDA de xuya nakin. Ji bo ku li şûna wê tabloyên NVDA-ya xwe yên asayî bikar bînin, Tune hilbijêre."
+msgstr "Li vir hilbijêre ka kîjan tabloya taybet dê were bikar anîn. Ew di mîhengên Braille yên NVDA de xuya nakin. Ji bo ku li şûna wê tabloyên NVDA yên asayî bikar bînî, Tune hilbijêre."
 
 #: addon\globalPlugins\brailleEssentials\settings.py:384
 msgid "Active custom &input table:"
-msgstr "Tabloya &têketina xwerû ya çalak:"
+msgstr "Tabloya &têketinê ya taybet a çalak:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:389
 msgid "Active custom &output table:"
-msgstr "Tabloya derketinê û xwerû ya çalak:"
+msgstr "Tabloya &derketinê ya taybet a çalak:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:397
 msgid "Registered &custom tables:"
-msgstr "Tabloyên qeydkirî û xwerû:"
+msgstr "Tabloyên &taybet ên qeydkirî:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:402
 msgid "Name"
@@ -1220,7 +1220,7 @@ msgstr "Dosî"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:405
 msgid "Output"
-msgstr "Karûabr"
+msgstr "Derketin"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:410
 msgid "&Add…"
@@ -1236,7 +1236,7 @@ msgstr "&Biguherîne…"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:413
 msgid "P&roperties…"
-msgstr "Taybetmendî…"
+msgstr "&Taybetmendî…"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:494
 #: addon\globalPlugins\brailleEssentials\settings.py:495
@@ -1250,7 +1250,7 @@ msgstr "Na"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:548
 msgid "New custom table"
-msgstr "Tabloya xwerû ya nû"
+msgstr "Tabloya taybet a nû"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:563
 #: addon\globalPlugins\brailleEssentials\settings.py:636
@@ -1264,16 +1264,16 @@ msgstr "Divê tabloyek ji bo têketin û/an derketinê were çalak kirin."
 #: addon\globalPlugins\brailleEssentials\settings.py:637
 #: addon\globalPlugins\brailleEssentials\settings.py:650
 msgid "Braille Extender"
-msgstr "Dirêjkerê Braille"
+msgstr "Braille Extender"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:599
 #, python-format
 msgid "Remove custom table %(name)s? The Liblouis file will be deleted."
-msgstr "Tabloya xwerû %(name)sjê bibe? Pelê Liblouis dê were jêbirin."
+msgstr "Tabloya taybet %(name)s jê bibe? Pelê Liblouis dê were jêbirin."
 
 #: addon\globalPlugins\brailleEssentials\settings.py:625
 msgid "Custom braille table properties"
-msgstr "Taybetmendiyên tabloya Braille ya xwerû"
+msgstr "Taybetmendiyên tabloya braille ya taybet"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:657
@@ -1282,7 +1282,7 @@ msgstr "Tabloyên Braille"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:682
 msgid "Preferred &output braille tables:"
-msgstr "Tabloyên braille yên tercîhkirî û derketinê:"
+msgstr "Tabloyên braille yên &derketinê yên tercîhkirî:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:690
 msgid "Preferred &input braille tables:"
@@ -1294,11 +1294,11 @@ msgstr "Tabloya têketina heyî bi kar bîne"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:704
 msgid "Input braille table for &keyboard shortcut keys:"
-msgstr "Tabloya Braille ya têketinê ji bo bişkokên kurterê yên klavyeyê:"
+msgstr "Tabloya braille ya têketinê ji bo bişkokên kurterê yên &klavyeyê:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:713
 msgid "&Additional Liblouis output pass:"
-msgstr "Derbasbûna Derketina Liblouis a Zêde:"
+msgstr "Derbasbûna derketinê ya &zêde ya Liblouis:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:720
 msgid "After the main output table, the selected table is applied again to the braille. Use None to show only the main table result."
@@ -1310,16 +1310,16 @@ msgstr "&Taban wekî valahî nîşan bide"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:730
 msgid "&Spaces per tab for the active braille display:"
-msgstr "&Caha ji bo her tabloyê ji bo dîmendera braille ya çalak:"
+msgstr "&Valahiyên ji bo her tabê ji bo dîmendera braille ya çalak:"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:739
 msgid "&Manage custom braille tables…"
-msgstr "&Tabloyên Braille yên xwerû birêve bibe…"
+msgstr "&Tabloyên braille yên taybet birêve bibe…"
 
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:783
 msgid "Rotor"
-msgstr ""
+msgstr "Rotor"
 
 #. Translators: Shown as the short description for this category in Braille Essentials settings.
 #: addon\globalPlugins\brailleEssentials\settings.py:785
@@ -1328,7 +1328,7 @@ msgstr "Mîheng bike ka kîjan tişt di rotorê de û bi çi rêzê xuya dibin."
 
 #: addon\globalPlugins\brailleEssentials\settings.py:796
 msgid "Rotor &items (checked entries are included when you cycle the rotor):"
-msgstr "&tiştên Rotorê (tomarên hatine kontrolkirin dema ku hûn rotorê diguherînin têne zêdekirin):"
+msgstr "&Tiştên rotorê (tomarên nîşankirî dema ku hûn rotorê diguherînin têne nav):"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:806
 msgid "Move &before"
@@ -1341,7 +1341,7 @@ msgstr "&Piştî veguhezîne"
 #. Translators: title of a dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:919
 msgid "Braille Essentials - Quick launches"
-msgstr "Pêdiviyên Braille - Destpêkirinên Bilez"
+msgstr "Braille Essentials - Destpêkirinên Bilez"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:931
 msgid "&Gestures:"
@@ -1412,16 +1412,16 @@ msgstr "Pêşketî"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:1131
 msgid "Avoid &cursor positions issues with some characters such as variation selectors"
-msgstr "Ji pirsgirêkên pozîsyonên nîşankerê bi hin karakteran re wekî hilbijêrên guhertoyê dûr bisekinin"
+msgstr "Ji pirsgirêkên pozîsyonên &nîşankerê bi hin karakteran re wekî hilbijêrên guhertoyê dûr bisekine"
 
 #: addon\globalPlugins\brailleEssentials\settings.py:1140
 msgid "force the refresh of braille region related to &foreground object"
-msgstr "nûkirina herêma braille ya têkildarî objeya pêşiyê bi zorê ve girêbide"
+msgstr "nûkirina herêma braille ya têkildarî objeya &pêşiyê bi zorê bike"
 
 #. Translators: title of add-on settings dialog.
 #: addon\globalPlugins\brailleEssentials\settings.py:1174
 msgid "Braille Essentials settings"
-msgstr "Mîhengên Pêdiviyên Braille"
+msgstr "Mîhengên Braille Essentials"
 
 #. Translators: The profile name for normal configuration
 #: addon\globalPlugins\brailleEssentials\settings.py:1189
@@ -1439,11 +1439,11 @@ msgstr "&Hejmara ragihandinên dawî yên ji bo parastinê:"
 
 #: addon\globalPlugins\brailleEssentials\speechhistorymode.py:46
 msgid "&Prefix entries with their position in the history"
-msgstr "&Pêşgirên tomarên bi cihê wan di dîrokê de"
+msgstr "Cihê tomaran di dîrokê de bixe &pêşiya wan"
 
 #: addon\globalPlugins\brailleEssentials\speechhistorymode.py:49
 msgid "&Read entries while browsing history"
-msgstr "Dema ku hûn di dîrokê de digerin, tomarên bixwînin"
+msgstr "Dema ku hûn di dîrokê de digerin, tomaran &bixwîne"
 
 #: addon\globalPlugins\brailleEssentials\speechhistorymode.py:149
 msgid "Announcement copied to clipboard"
@@ -1462,7 +1462,7 @@ msgstr "Matematîk"
 #. Translators: This is a label for an Entry Type radio button in add dictionary entry dialog.
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:35
 msgid "Replace"
-msgstr "Diberdaxistin"
+msgstr "Biguherîne"
 
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:43
 msgid "Both (input and output)"
@@ -1494,7 +1494,7 @@ msgstr "Qalib"
 #. Translators: The label for a column in dictionary entries list and in a list of symbols from symbol pronunciation dialog used to identify replacement for a pattern or a symbol
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:192
 msgid "Representation"
-msgstr "Cîgirî"
+msgstr "Nûnertî"
 
 #. Translators: The label for a column in dictionary entries list used to identify whether the entry is a sign, math, replace
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:194
@@ -1659,7 +1659,7 @@ msgstr "Nûnertiya karakterên nediyar"
 #. Translators: label of dialog
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:431
 msgid "Representation &method:"
-msgstr "Nûnerî &rêbaz:"
+msgstr "&Rêbaza nûnertiyê:"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:439
 msgid "Specify another &pattern"
@@ -1667,7 +1667,7 @@ msgstr "&Nimûneyek din diyar bike"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:445
 msgid "Show punctuation/symbol &name for undefined characters if available (can cause a lag)"
-msgstr "Heke hebin, ji bo tîpên nediyar nîşan bide: nîşaneyên xalbendî/sembolê &nav (dikare bibe sedema derengketinê)"
+msgstr "Heke hebe, ji bo tîpên nediyar &navê xalbendî/sembolê nîşan bide (dikare bibe sedema derengketinê)"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:455
 msgid "Use Unicode character name at last resort (when no other description is available)"
@@ -1675,11 +1675,11 @@ msgstr "Navê karakterê Unicode di çareya dawîn de bikar bîne (dema ku ravek
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:462
 msgid "E&xclude characters from description (x=hex, d=decimal, or direct characters, comma-separated):"
-msgstr "Tîpên ji ravekirinê derxîne (x=hezdeh, d=dehî, an tîpên rasterast, bi komepeyvê veqetandî):"
+msgstr "Tîpan ji ravekirinê &derxîne (x=şazdehî, d=dehî, an tîpên rasterast, bi bêhnokê veqetandî):"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:472
 msgid "Also describe e&xtended characters (e.g.: country flags)"
-msgstr "Her wiha karakterên berfireh jî rave bike (mînak: alayên welatan)"
+msgstr "Her wiha karakterên &berfireh jî rave bike (mînak: alayên welatan)"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:476
 msgid "&Full extended description"
@@ -1687,7 +1687,7 @@ msgstr "&Danasîna berfireh a tevahî"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:478
 msgid "Show the si&ze taken"
-msgstr "Mezinahî û qebareya hatî girtin nîşan bide"
+msgstr "&Mezinahiya girtî nîşan bide"
 
 #: addon\globalPlugins\brailleEssentials\undefinedchars.py:481
 msgid "&Start tag:"
@@ -1789,56 +1789,56 @@ msgstr "Otomatîkî ({name})"
 #: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:300
 #, python-brace-format
 msgid "{main} ({detail})"
-msgstr ""
+msgstr "{main} ({detail})"
 
 #. Translators: Merged table columns in a braille routing flash (e.g. columns 1-3).
 #: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:346
 #, python-brace-format
 msgid "columns {start}-{end}"
-msgstr ""
+msgstr "stûnên {start}-{end}"
 
 #. Translators: A single table column in a braille routing flash (e.g. column 2).
 #: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:348
 #, python-brace-format
 msgid "column {column}"
-msgstr ""
+msgstr "stûn {column}"
 
 #. Translators: Merged table rows in a braille routing flash (e.g. rows 2-4).
 #: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:354
 #, python-brace-format
 msgid "rows {start}-{end}"
-msgstr ""
+msgstr "rêzên {start}-{end}"
 
 #. Translators: A single table row in a braille routing flash (e.g. row 2).
 #: addon\globalPlugins\brailleEssentials\virtualBufferTableBraille.py:356
 #, python-brace-format
 msgid "row {row}"
-msgstr ""
+msgstr "rêz {row}"
 
 #. Translators: title of the Virtual documents category in Braille Extender settings.
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:17
 msgid "Virtual documents"
-msgstr ""
+msgstr "Belgeyên virtual"
 
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:19
 msgid "Choose how tables in browse mode (web pages and other virtual documents) appear on the braille display."
-msgstr ""
+msgstr "Hilbijêrin ka tabloyên di moda gerokê de (rûpelên webê û belgeyên virtual ên din) li ser dîmendera braille çawa xuya bibin."
 
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:28
 msgid "Display full table &row on one braille line"
-msgstr ""
+msgstr "&Tevahiya rêza tabloyê li ser yek xêza braille nîşan bide"
 
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:35
 msgid "&Separator between cells:"
-msgstr ""
+msgstr "&Veqetînera di navbera şaneyan de:"
 
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:41
 msgid "Start of &row line:"
-msgstr ""
+msgstr "Destpêka xêza &rêzê:"
 
 #: addon\globalPlugins\brailleEssentials\virtualDocumentSettings.py:47
 msgid "End of row &line:"
-msgstr ""
+msgstr "Dawiya &xêza rêzê:"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:81
 #, python-format
@@ -1855,7 +1855,7 @@ msgstr "&Jestên ji bo vê dîmenderê…"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:266
 msgid "Shows a browseable summary of braille profile bindings and add-on keyboard shortcuts."
-msgstr "Kurteya girêdanên profîla braille û kurtebirên klavyeyê yên lêzêdekirî nîşan dide ku dikare were gerandin."
+msgstr "Kurteyek gerok a girêdanên profîla braille û kurtebirên klavyeyê yên pêvekê nîşan dide."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:271
 msgid "&Settings..."
@@ -1867,7 +1867,7 @@ msgstr "Mîhengên pêvekan vedike."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:277
 msgid "Table &dictionaries"
-msgstr "Tablo û Ferheng"
+msgstr "&Ferhengên tabloyê"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:277
 msgid "'Braille dictionaries' menu"
@@ -1875,7 +1875,7 @@ msgstr "Menûya 'Ferhengên Braille'"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:281
 msgid "&Global dictionary"
-msgstr "Ferhenga &General"
+msgstr "Ferhenga &gerdûnî"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:282
 msgid "A dialog where you can set global dictionary by adding dictionary entries to the list."
@@ -1891,7 +1891,7 @@ msgstr "Diyalogek ku hûn dikarin ferhenga taybetî ya tabloyê bi zêdekirina t
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:295
 msgid "Te&mporary dictionary"
-msgstr "Ferhenga Demkî"
+msgstr "Ferhenga &demkî"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:296
 msgid "A dialog where you can set temporary dictionary by adding dictionary entries to the list."
@@ -1899,15 +1899,15 @@ msgstr "Paceyek diyalogê ku hûn dikarin bi zêdekirina tomarên ferhengê li n
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:302
 msgid "&Custom braille tables..."
-msgstr "&Tabloyên Braille yên xwerû..."
+msgstr "&Tabloyên braille yên taybet..."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:303
 msgid "Add, remove, and edit your own Liblouis braille tables."
-msgstr ""
+msgstr "Tabloyên braille yên Liblouis ên xwe zêde bikin, rakin û biguherînin."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:312
 msgid "Advanced &input mode dictionary..."
-msgstr "Ferhenga moda &ketinê ya pêşketî..."
+msgstr "Ferhenga moda tê&ketinê ya pêşketî..."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:312
 msgid "Advanced input mode configuration"
@@ -1923,7 +1923,7 @@ msgstr "Mîhengkirina destpêkirina bilez"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:324
 msgid "Braille input table &overview"
-msgstr "Tabloya têketina Braille û pêşdîtin"
+msgstr "&Pêşdîtina tabloya têketina braille"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:324
 msgid "Overview of the current input braille table"
@@ -1939,7 +1939,7 @@ msgstr "Vê pêvekê ji nû ve bar bike."
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:330
 msgid "&Braille Essentials"
-msgstr "Pêdiviyên bingehîn ên Braille"
+msgstr "&Braille Essentials"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:463
 msgid "Select the previous rotor category (links, headings, review, and so on)"
@@ -1963,7 +1963,7 @@ msgstr "Rêz"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:478
 msgid "Paragraph"
-msgstr "Madde"
+msgstr "Paragraf"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:478
 msgid "Page"
@@ -2065,7 +2065,7 @@ msgstr "Raporkirina taybetmendiyên tîpan di braille de (stûr, îtalîk, xêzk
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:660
 msgid "Turn alignment indicators in braille (left, center, right, justified) on or off"
-msgstr "Nîşaneyên hevrêzkirinê di braille de (çep, navend, rast, rastkirî) vekin an jî vemirînin"
+msgstr "Nîşaneyên hevrêzkirinê di braille de (çep, navend, rast, ji her du aliyan) veke an jî vemirîne"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:667
 msgid "Show only plain text in braille (strip most structure and attribute marks)"
@@ -2081,7 +2081,7 @@ msgstr "Moda nivîsa sade neçalak e"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:680
 msgid "Cycle how NVDA speaks the current line when you scroll braille (off, focus, review, or both)"
-msgstr "Dema ku hûn braille digerînin, NVDA çawa rêza heyî diaxive (vemirandin, fokuskirin, nirxandin, an herdu jî) bizivirîne"
+msgstr "Awayê ku NVDA rêza heyî dixwîne dema ku hûn braille digerînin biguherîne (girtî, fokus, nirxandin, an herdu jî)"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:692
 msgid "Turn NVDA speech on or off (same as the built-in speech toggle)"
@@ -2093,7 +2093,7 @@ msgstr "Axaftin qut bû"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:699
 msgid "Speech on"
-msgstr "Axaftin li ser"
+msgstr "Axaftin vekirî ye"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:703
 msgid "Read extra details for the review cursor (name, description, value; for example a link URL)"
@@ -2140,7 +2140,7 @@ msgstr "Hilbijartinê wergerîne hejmarên xalan (danasînên şaneyan) û wan d
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:764
 msgid "Braille Unicode to cell descriptions"
-msgstr "Danasînên Braille Unicode bo şaneyan"
+msgstr "Braille Unicode bo danasînên şaneyan"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:768
 msgid "Convert selected dot-number text (for example 125-24-0) to Unicode braille cells"
@@ -2160,7 +2160,7 @@ msgstr "Navên nîşanan an sembolan di Braille de ji bo tîpên nediyar vekin a
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:803
 msgid "Punctuation or symbol names for undefined characters in braille on"
-msgstr "Navên xalbendî an sembolan ji bo tîpên nediyar ên di Braille de li ser"
+msgstr "Navên xalbendî an sembolan ji bo tîpên nediyar ên di Braille de vekirî ne"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:805
 msgid "Punctuation or symbol names for undefined characters in braille off"
@@ -2183,8 +2183,8 @@ msgid "Turn Braille Essentials automatic braille scrolling on or off"
 msgstr "Vekirina an jî neçalakkirina geroka otomatîk a Braille Essentials"
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:861
-#: addon\globalPlugins\brailleEssentials\__init__.py:972
-#: addon\globalPlugins\brailleEssentials\__init__.py:981
+#: addon\globalPlugins\brailleEssentials\__init__.py:971
+#: addon\globalPlugins\brailleEssentials\__init__.py:980
 msgid "Autoscroll feature unavailable (patch not applied)"
 msgstr "Taybetiya geroka otomatîkî ne berdest e (patch nehatiye sepandin)"
 
@@ -2200,280 +2200,280 @@ msgstr "Bişkoja kêmkirina deng a sîstemê bikirtînin û asta nû bi braille 
 msgid "Press the system mute key and report the new mute or volume state"
 msgstr "Bişkoja bêdengkirina pergalê bikirtînin û rewşa bêdeng an jî ya deng a nû ragihînin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:885
+#: addon\globalPlugins\brailleEssentials\__init__.py:884
 msgid "Show a browseable summary of braille profile gestures and add-on keyboard shortcuts"
-msgstr "Kurteya gerok a jestên profîla braille û kurtebirên klavyeyê yên lêzêdekirî nîşan bide"
+msgstr "Kurteya gerok a jestên profîla braille û kurtebirên klavyeyê yên pêvekê nîşan bide"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:951
+#: addon\globalPlugins\brailleEssentials\__init__.py:950
 msgid "Run a quick-launch item (application, file, or URL) configured in Braille Essentials settings"
-msgstr "Tiştekî destpêkirina bilez (serlêdan, pel, an URL) ku di mîhengên Braille Essentials de hatî mîheng kirin bixebitîne"
+msgstr "Tiştekî destpêkirina bilez (sepan, pel, an URL) ku di mîhengên Braille Essentials de hatî mîheng kirin bixebitîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:966
+#: addon\globalPlugins\brailleEssentials\__init__.py:965
 msgid "No such file or directory"
 msgstr "Pel an peldankek wisa tune ye"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:969
+#: addon\globalPlugins\brailleEssentials\__init__.py:968
 msgid "Increase the delay before the braille display auto-scrolls to the next chunk"
 msgstr "Derengiya berî ku dîmendera braille bixweber ber bi perçeya din ve biçe zêde bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:978
+#: addon\globalPlugins\brailleEssentials\__init__.py:977
 msgid "Decrease the delay before the braille display auto-scrolls to the next chunk"
 msgstr "Derengiya berî ku dîmendera braille bixweber ber bi beşa din ve biçe kêm bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:989
+#: addon\globalPlugins\brailleEssentials\__init__.py:988
 msgid "Switch to the next Liblouis input table from your Braille Essentials list (including automatic selection)"
 msgstr "Ji lîsteya Braille Essentials ya xwe (bi hilbijartina otomatîkî ve) derbasî tabloya têketina Liblouis ya din bibe"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1000
-#: addon\globalPlugins\brailleEssentials\__init__.py:1026
+#: addon\globalPlugins\brailleEssentials\__init__.py:999
+#: addon\globalPlugins\brailleEssentials\__init__.py:1025
 msgid "You must choose at least two tables for this feature. Please fill in the settings"
 msgstr "Divê hûn ji bo vê taybetmendiyê herî kêm du tabloyan hilbijêrin. Ji kerema xwe mîhengan tijî bikin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1011
+#: addon\globalPlugins\brailleEssentials\__init__.py:1010
 #, python-format
 msgid "Input: %s"
 msgstr "Têketin: %s"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1015
+#: addon\globalPlugins\brailleEssentials\__init__.py:1014
 msgid "Switch to the next Liblouis output table from your Braille Essentials list (including automatic selection)"
 msgstr "Ji lîsteya Braille Essentials ya xwe (bi hilbijartina otomatîkî ve) derbasî tabloya derana Liblouis a din bibe"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1037
+#: addon\globalPlugins\brailleEssentials\__init__.py:1036
 #, python-format
 msgid "Output: %s"
 msgstr "Derketin: %s"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1040
+#: addon\globalPlugins\brailleEssentials\__init__.py:1039
 msgid "Announce the active Liblouis input and output table names in speech and braille"
 msgstr "Navên tabloyên têketin û derketinê yên Liblouis ên çalak bi axaftin û braille ragihînin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1048
+#: addon\globalPlugins\brailleEssentials\__init__.py:1047
 #, python-brace-format
 msgid "Input and output: {I}."
 msgstr "Têketin û derketin: {I}."
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1049
+#: addon\globalPlugins\brailleEssentials\__init__.py:1048
 #, python-brace-format
 msgid "I⣿O:{I}"
-msgstr "Ez⣿O:{I}"
+msgstr "I⣿O:{I}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1053
+#: addon\globalPlugins\brailleEssentials\__init__.py:1052
 #, python-brace-format
 msgid "Input: {I}; Output: {O}"
 msgstr "Têketin: {I}; Derketin: {O}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1054
+#: addon\globalPlugins\brailleEssentials\__init__.py:1053
 #, python-brace-format
 msgid "I:{I} ⣿ O: {O}"
-msgstr ""
+msgstr "I:{I} ⣿ O: {O}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1059
+#: addon\globalPlugins\brailleEssentials\__init__.py:1058
 msgid "Show character information for the review cursor: Unicode name, speech symbol, braille cells, and numeric bases"
 msgstr "Agahiyên karakteran ji bo nîşankera nirxandinê nîşan bide: Navê Unicode, sembola axaftinê, şaneyên Braille, û bingehên hejmarî"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1066
+#: addon\globalPlugins\brailleEssentials\__init__.py:1065
 msgid "Show the speech symbol string for the current selection in braille"
 msgstr "Rêza sembola axaftinê ji bo hilbijartina heyî bi braille nîşan bide"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1076
+#: addon\globalPlugins\brailleEssentials\__init__.py:1075
 msgid "Repeat the last keyboard shortcut you issued from the braille display"
 msgstr "Kurterêya klavyeyê ya dawî ya ku te ji dîmendera braille derxistiye dubare bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1079
+#: addon\globalPlugins\brailleEssentials\__init__.py:1078
 msgid "No shortcut performed from a braille display"
 msgstr "Kurterê ji dîmendera braille nehatiye kirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1100
+#: addon\globalPlugins\brailleEssentials\__init__.py:1099
 msgid "Braille Essentials reloaded"
-msgstr "Pêdiviyên Braille ji nû ve hatin barkirin"
+msgstr "Braille Essentials ji nû ve hat barkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1103
+#: addon\globalPlugins\brailleEssentials\__init__.py:1102
 msgid "Reload Braille Essentials settings, gesture maps, and patches without restarting NVDA"
 msgstr "Mîhengên Braille Essentials, nexşeyên jestan, û patchan bêyî ji nû ve destpêkirina NVDA ji nû ve bar bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1110
+#: addon\globalPlugins\brailleEssentials\__init__.py:1109
 msgid "Reload the primary braille display chosen in Braille Essentials or NVDA (when that slot follows NVDA's active display)"
 msgstr "Dîmendera braille ya sereke ya ku di Braille Essentials an NVDA de hatî hilbijartin ji nû ve bar bike (dema ku ew hêl li dû dîmendera çalak a NVDA tê)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1118
+#: addon\globalPlugins\brailleEssentials\__init__.py:1117
 msgid "Reload the second favorite braille display chosen in Braille Essentials settings"
 msgstr "Duyemîn dîmendera braille ya bijare ya ku di mîhengên Braille Essentials de hatî hilbijartin ji nû ve bar bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1129
+#: addon\globalPlugins\brailleEssentials\__init__.py:1128
 msgid "No braille display specified. No reload to do"
-msgstr "Nîşandana Braille nehatiye destnîşankirin. Ji bo ji nû ve barkirinê tune ye"
+msgstr "Dîmendera braille nehatiye destnîşankirin. Tiştek ji bo ji nû ve barkirinê tune ye"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "WIN"
-msgstr "SERKEFTIN"
+msgstr "WIN"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "CTRL"
-msgstr ""
+msgstr "CTRL"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "SHIFT"
-msgstr "PAŞVEAVÊTIN"
+msgstr "SHIFT"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "ALT"
-msgstr ""
+msgstr "ALT"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1274
+#: addon\globalPlugins\brailleEssentials\__init__.py:1273
 msgid "Cancel staged modifier keys from the braille keyboard before emulating a PC shortcut"
 msgstr "Berî ku kurtebirrek PC-yê teqlîd bikin, bişkokên guherker ên qonaxkirî ji klavyeya braille betal bikin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1281
+#: addon\globalPlugins\brailleEssentials\__init__.py:1280
 msgid "Keyboard shortcut cancelled"
 msgstr "Kurterêya klavyeyê hat betalkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1283
+#: addon\globalPlugins\brailleEssentials\__init__.py:1282
 msgid "Scroll the braille display backward by one full width"
 msgstr "Dîmendera braille bi yek firehiya tevahî paşve bizivirîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1287
+#: addon\globalPlugins\brailleEssentials\__init__.py:1286
 msgid "Scroll the braille display forward by one full width"
 msgstr "Dîmendera braille bi yek firehiya tevahî ber bi pêş ve bizivirîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1324
+#: addon\globalPlugins\brailleEssentials\__init__.py:1323
 msgid "Developer: toggle verbose logging of text info at the review cursor"
 msgstr "Pêşdebir: tomarkirina berfireh a agahdariya nivîsê li ser nîşankera nirxandinê çalak bike"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1333
+#: addon\globalPlugins\brailleEssentials\__init__.py:1332
 msgid "Save the current braille window as a snapshot; press twice quickly to clear the saved snapshot"
 msgstr "Paceya Braille ya heyî wekî wêneyekî tomar bike; ji bo paqijkirina wêneyê tomarkirî du caran bi lez bitikîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1341
+#: addon\globalPlugins\brailleEssentials\__init__.py:1340
 msgid "Current braille view saved"
-msgstr "Dîtina Braille ya niha hatî tomarkirin"
+msgstr "Dîtina braille ya niha hat tomarkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1344
+#: addon\globalPlugins\brailleEssentials\__init__.py:1343
 msgid "Buffer cleaned"
 msgstr "Tampon hate paqijkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1347
+#: addon\globalPlugins\brailleEssentials\__init__.py:1346
 msgid "Show the saved braille snapshot briefly; press twice for a browseable copy"
 msgstr "Wêneya Braille ya tomarkirî bi kurtasî nîşan bide; ji bo kopiyek gerok du caran bikirtîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1355
+#: addon\globalPlugins\brailleEssentials\__init__.py:1354
 msgid "View saved"
-msgstr "Binêre tomarkirî"
+msgstr "Dîtin hat tomarkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1357
+#: addon\globalPlugins\brailleEssentials\__init__.py:1356
 msgid "Buffer empty"
 msgstr "Tampon vala ye"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1387
+#: addon\globalPlugins\brailleEssentials\__init__.py:1386
 msgid "Pause or resume the braille display cell test pattern"
 msgstr "Şêweya ceribandina şaneya nîşandana Braille rawestîne an jî ji nû ve bide destpêkirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1394
+#: addon\globalPlugins\brailleEssentials\__init__.py:1393
 msgid "Pause"
-msgstr "Mizdan"
+msgstr "Rawestandin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1394
+#: addon\globalPlugins\brailleEssentials\__init__.py:1393
 msgid "Resume"
 msgstr "Dîsa vekirin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1435
+#: addon\globalPlugins\brailleEssentials\__init__.py:1434
 msgid "Slow down the braille cell test pattern (longer interval between updates)"
 msgstr "Qaliba ceribandina şaneya braille hêdî bike (navbera dirêjtir di navbera nûvekirinan de)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1442
+#: addon\globalPlugins\brailleEssentials\__init__.py:1441
 msgid "Speed up the braille cell test pattern (shorter interval between updates)"
 msgstr "Şêweya ceribandina şaneya braille bileztir bike (navbera kurttir di navbera nûvekirinan de)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1451
+#: addon\globalPlugins\brailleEssentials\__init__.py:1450
 msgid "Switch to the previous braille cell test pattern"
 msgstr "Biguhere bo qaliba ceribandina şaneya braille ya berê"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1459
-#: addon\globalPlugins\brailleEssentials\__init__.py:1469
+#: addon\globalPlugins\brailleEssentials\__init__.py:1458
+#: addon\globalPlugins\brailleEssentials\__init__.py:1468
 #, python-format
 msgid "Auto test type %d"
 msgstr "Cureyê testa otomatîk %d"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1461
+#: addon\globalPlugins\brailleEssentials\__init__.py:1460
 msgid "Switch to the next braille cell test pattern"
 msgstr "Biguhere bo qaliba ceribandina şaneya braille ya din"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1473
+#: addon\globalPlugins\brailleEssentials\__init__.py:1472
 msgid "Start or stop the built-in braille cell test pattern (for display alignment and timing)"
 msgstr "Şêwaza ceribandina şaneya braille ya çêkirî dest pê bike an rawestîne (ji bo hevrêzkirina dîmenderê û demjimêrkirinê)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1486
+#: addon\globalPlugins\brailleEssentials\__init__.py:1485
 msgid "Auto test stopped"
 msgstr "Testa otomatîkî rawestiya"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1497
+#: addon\globalPlugins\brailleEssentials\__init__.py:1496
 msgid "Auto test started. Use the up and down arrow keys to change speed. Use the left and right arrow keys to change test type. Use space key to pause or resume the test. Use escape key to quit"
 msgstr "Testa otomatîk dest pê kir. Ji bo guhertina lezê bişkokên tîrên jor û jêr bikar bînin. Ji bo guhertina cûreya testê bişkokên tîrên çep û rast bikar bînin. Ji bo rawestandin an jî berdewamkirina testê bişkoka space bikar bînin. Ji bo derketinê bişkoka escape bikar bînin"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1506
+#: addon\globalPlugins\brailleEssentials\__init__.py:1505
 msgid "Open the dialog to add or inspect a Liblouis dictionary entry for the character under the review cursor"
 msgstr "Ji bo zêdekirin an vekolîna têketinek ferhenga Liblouis ji bo karakterê di bin nîşankera nirxandinê de, diyalogê veke"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1514
+#: addon\globalPlugins\brailleEssentials\__init__.py:1513
 msgid "Add dictionary entry or see a dictionary"
 msgstr "Têketina ferhengê lê zêde bike an ferhengekê bibîne"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1519
+#: addon\globalPlugins\brailleEssentials\__init__.py:1518
 msgid "Skip or include blank lines when scrolling long text in braille"
-msgstr "Dema ku hûn nivîsa dirêj bi zimanê Braille digerînin, xetên vala derbas bikin an jî tê de binivîsin"
+msgstr "Dema gerandina nivîsa dirêj bi braille, rêzên vala derbas bike an jî wan jî nîşan bide"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1525
+#: addon\globalPlugins\brailleEssentials\__init__.py:1524
 msgid "Skip blank lines enabled"
 msgstr "Derbaskirina xetên vala çalak bû"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1527
+#: addon\globalPlugins\brailleEssentials\__init__.py:1526
 msgid "Skip blank lines disabled"
 msgstr "Derbaskirina xetên vala neçalak e"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1531
+#: addon\globalPlugins\brailleEssentials\__init__.py:1530
 msgid "Cycle how routing keys behave in edit fields (normal, emulate arrows with beeps, or emulate arrows silently)"
-msgstr "Bizivirîne ka çawa bişkokên rêwerzê di qadên guherandinê de tevdigerin (asayî, tîran bi bîp teqlîd bike, an jî tîran bêdeng teqlîd bike)"
+msgstr "Reftara bişkokên rêkirinê di qadên sererastkirinê de biguherîne (asayî, tîran bi bîp teqlîd bike, an jî tîran bi bêdengî teqlîd bike)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1551
+#: addon\globalPlugins\brailleEssentials\__init__.py:1550
 msgid "Turn Braille Essentials speech history mode on or off (captures speech for later review)"
 msgstr "Moda dîroka axaftina Braille Essentials vekin an jî vemirînin (axaftinê ji bo nirxandina paşê tomar dike)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1557
+#: addon\globalPlugins\brailleEssentials\__init__.py:1556
 msgid "Speech History Mode disabled"
 msgstr "Moda Dîroka Axaftinê neçalak e"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1559
+#: addon\globalPlugins\brailleEssentials\__init__.py:1558
 msgid "Speech History Mode enabled"
 msgstr "Moda Dîroka Axaftinê çalak bû"
 
 #: addon\appModules\brailleExtenderExcel.py:61
 msgid "Row range on one line"
-msgstr ""
+msgstr "Navbera rêzan li ser yek xêzê"
 
 #: addon\appModules\brailleExtenderExcel.py:62
 msgid "Column range on one line"
-msgstr ""
+msgstr "Navbera stûnan li ser yek xêzê"
 
 #. Translators: Default short label at the start of an Excel row-range braille line, before the cell address.
 #. English example on the display: "row A2: sale |  | 99". Keep brief. Do not add spaces at the end.
 #: addon\appModules\brailleExtenderExcel.py:67
 msgctxt "excelBrailleAxis"
 msgid "row"
-msgstr ""
+msgstr "rêz"
 
 #. Translators: Default short label at the start of an Excel column-range braille line, before the cell address.
 #. English example on the display: "col A2: sale |  | 99". Keep brief. Do not add spaces at the end.
 #: addon\appModules\brailleExtenderExcel.py:70
 msgctxt "excelBrailleAxis"
 msgid "col"
-msgstr ""
+msgstr "stûn"
 
-#: addon\appModules\brailleExtenderExcel.py:1209
+#: addon\appModules\brailleExtenderExcel.py:1208
 msgid "Cycle Excel braille view (focused cell, row range, or column range on one line)"
-msgstr ""
+msgstr "Dîtina braille ya Excel biguherîne (şaneya fokuskirî, navbera rêzan, an navbera stûnan li ser yek xêzê)"
 
-#: addon\appModules\brailleExtenderExcel.py:1215
+#: addon\appModules\brailleExtenderExcel.py:1214
 msgid "Report cell formulas in braille is disabled. Enable it in Braille Essentials settings, Excel."
-msgstr ""
+msgstr "Ragihandina formulên şaneyan bi braille neçalak e. Wê di mîhengên Braille Essentials, Excel de çalak bikin."
 
 #. Add-on description
 #. Translators: Long description to be shown for this add-on on add-on information from add-on store
@@ -2506,18 +2506,18 @@ msgid "This add-on provides essential features for NVDA users relying on braille
 "* Add actions and quick navigation through a rotor"
 msgstr "Ev pêvek ji bo bikarhênerên NVDA yên ku xwe dispêrin piştgiriya braille taybetmendiyên bingehîn peyda dike. Taybetmendiyên jêrîn, ku ji Braille Extender hatine wergirtin, hene:\n\n"
 "* Du dîmenderên braille yên bijare bi kurtebiran ji nû ve bar bikin.\n"
-"* Girêdana otomatîk a kursorê di rola termînalê de mîna di PuTTY, Powershell, bash, cmd de.\n"
+"* Girêdana otomatîk a nîşankera nirxandinê di rola termînalê de mîna di PuTTY, Powershell, bash, cmd de.\n"
 "* Geroka otomatîk.\n"
-"* Di navbera çend tabloyên braille yên ketin/derketinê de guheztin.\n"
+"* Di navbera çend tabloyên braille yên têketin/derketinê de guheztin.\n"
 "* Nivîsê bi taybetmendiyên taybetî bi rêya xala 7, xala 8 an herduyan nîşan bikin.\n"
 "* Du tabloyên braille yên derketinê di heman demê de bikar bînin.\n"
 "* Nîşanên tabê wekî valahiyan nîşan bide.\n"
-"* Bişkokên gerandina pêş û paş ve bizivirîne.\n"
+"* Bişkokên gerandina pêş û paş berevajî bike.\n"
 "* Di dema gerandina nivîsê de, çi di moda nirxandinê de, çi di moda fokusê de an jî herduyan de, rêza heyî bibêje.\n"
 "* Nivîsê bi hêsanî bi Unicode braille werdigerîne û berevajî wê. Mînak: z <--> ⠵.\n"
 "* Danasîna şaneyê veguherîne Unicode braille û berevajî wê. Mînak: 123 <--> ⠇.\n"
 "* Klavyeya braille kilît bike.\n"
-"* Serlêdanek/URL-ê bi jestê veke.\n"
+"* Sepanek/URL-yekê bi jestê veke.\n"
 "* Ferhengên Braille.\n"
 "* Bi yek destî ji klavyeya braille binivîse.\n"
 "* Karakterên nediyar ji tabloyên braille (tevî emojiyan) bi karanîna temsîlên alternatîf nîşan bide.\n"
@@ -2534,6 +2534,7 @@ msgstr "Ev pêvek ji bo bikarhênerên NVDA yên ku xwe dispêrin piştgiriya br
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:58
-msgid "* Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands."
+msgid "* Braille Essentials add-on is incompatible with umanWare BrailleNote Evolve. An error dialog will be shown when attempting to install the add-on on the BrailleNote Evolve.\n"
+"* Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands."
 msgstr ""
 

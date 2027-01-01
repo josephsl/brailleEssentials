@@ -2,8 +2,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: nvdaaddons\n"
 "Report-Msgid-Bugs-To: 'nvda-translations@groups.io'\n"
-"POT-Creation-Date: 2026-12-31 01:23+0000\n"
-"PO-Revision-Date: 2026-12-31 01:26\n"
+"POT-Creation-Date: 2027-01-01 22:42+0000\n"
+"PO-Revision-Date: 2027-01-01 22:44\n"
 "Last-Translator: \n"
 "Language-Team: Ukrainian\n"
 "Language: uk_UA\n"
@@ -1076,7 +1076,7 @@ msgstr "Реалізація цієї функції триває. Дякуєм�
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:472
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:481
 #: addon\globalPlugins\brailleEssentials\tabledictionaries.py:490
-#: addon\globalPlugins\brailleEssentials\__init__.py:1598 buildVars.py:21
+#: addon\globalPlugins\brailleEssentials\__init__.py:1597 buildVars.py:21
 msgid "Braille Essentials"
 msgstr ""
 
@@ -2183,8 +2183,8 @@ msgid "Turn Braille Essentials automatic braille scrolling on or off"
 msgstr ""
 
 #: addon\globalPlugins\brailleEssentials\__init__.py:861
-#: addon\globalPlugins\brailleEssentials\__init__.py:972
-#: addon\globalPlugins\brailleEssentials\__init__.py:981
+#: addon\globalPlugins\brailleEssentials\__init__.py:971
+#: addon\globalPlugins\brailleEssentials\__init__.py:980
 msgid "Autoscroll feature unavailable (patch not applied)"
 msgstr "Функція автопрокручування недоступна (патч не застосовано)"
 
@@ -2200,248 +2200,248 @@ msgstr "Натиснути системну клавішу зменшення г
 msgid "Press the system mute key and report the new mute or volume state"
 msgstr "Натиснути клавішу вимкнення звуку системи та повідомити про новий стан вимкнення звуку або гучності"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:885
+#: addon\globalPlugins\brailleEssentials\__init__.py:884
 msgid "Show a browseable summary of braille profile gestures and add-on keyboard shortcuts"
 msgstr "Показати доступний для перегляду список жестів Брайля профілю та додаткових комбінацій клавіш"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:951
+#: addon\globalPlugins\brailleEssentials\__init__.py:950
 msgid "Run a quick-launch item (application, file, or URL) configured in Braille Essentials settings"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:966
+#: addon\globalPlugins\brailleEssentials\__init__.py:965
 msgid "No such file or directory"
 msgstr "Немає такого файлу або каталогу"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:969
+#: addon\globalPlugins\brailleEssentials\__init__.py:968
 msgid "Increase the delay before the braille display auto-scrolls to the next chunk"
 msgstr "Збільшити затримку перед автоматичним прокручуванням брайлівського дисплея до наступного блоку"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:978
+#: addon\globalPlugins\brailleEssentials\__init__.py:977
 msgid "Decrease the delay before the braille display auto-scrolls to the next chunk"
 msgstr "Зменшити затримку перед автоматичним прокручуванням брайлівського дисплея до наступного блоку"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:989
+#: addon\globalPlugins\brailleEssentials\__init__.py:988
 msgid "Switch to the next Liblouis input table from your Braille Essentials list (including automatic selection)"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1000
-#: addon\globalPlugins\brailleEssentials\__init__.py:1026
+#: addon\globalPlugins\brailleEssentials\__init__.py:999
+#: addon\globalPlugins\brailleEssentials\__init__.py:1025
 msgid "You must choose at least two tables for this feature. Please fill in the settings"
 msgstr "Для цієї функції ви повинні обрати щонайменше дві таблиці. Будь ласка, зробіть це в налаштуваннях"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1011
+#: addon\globalPlugins\brailleEssentials\__init__.py:1010
 #, python-format
 msgid "Input: %s"
 msgstr "Введення: %s"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1015
+#: addon\globalPlugins\brailleEssentials\__init__.py:1014
 msgid "Switch to the next Liblouis output table from your Braille Essentials list (including automatic selection)"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1037
+#: addon\globalPlugins\brailleEssentials\__init__.py:1036
 #, python-format
 msgid "Output: %s"
 msgstr "Виведення: %s"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1040
+#: addon\globalPlugins\brailleEssentials\__init__.py:1039
 msgid "Announce the active Liblouis input and output table names in speech and braille"
 msgstr "Оголошувати назви активних таблиць виведення та введення Liblouis мовленням та шрифтом Брайля"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1048
+#: addon\globalPlugins\brailleEssentials\__init__.py:1047
 #, python-brace-format
 msgid "Input and output: {I}."
 msgstr "Введення і виведення: {I}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1049
+#: addon\globalPlugins\brailleEssentials\__init__.py:1048
 #, python-brace-format
 msgid "I⣿O:{I}"
 msgstr "I⣿O:{I}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1053
+#: addon\globalPlugins\brailleEssentials\__init__.py:1052
 #, python-brace-format
 msgid "Input: {I}; Output: {O}"
 msgstr "Введення: {I}; виведення: {O}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1054
+#: addon\globalPlugins\brailleEssentials\__init__.py:1053
 #, python-brace-format
 msgid "I:{I} ⣿ O: {O}"
 msgstr "I:{I} ⣿ O: {O}"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1059
+#: addon\globalPlugins\brailleEssentials\__init__.py:1058
 msgid "Show character information for the review cursor: Unicode name, speech symbol, braille cells, and numeric bases"
 msgstr "Показувати інформацію про символи для переглядового курсору: ім’я Unicode, мовний символ, клітинки Брайля та бази чисел"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1066
+#: addon\globalPlugins\brailleEssentials\__init__.py:1065
 msgid "Show the speech symbol string for the current selection in braille"
 msgstr "Показати рядок символів мовлення для поточної області вибору шрифтом Брайля"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1076
+#: addon\globalPlugins\brailleEssentials\__init__.py:1075
 msgid "Repeat the last keyboard shortcut you issued from the braille display"
 msgstr "Повторює останню комбінацію, виконану на брайлівському дисплеї"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1079
+#: addon\globalPlugins\brailleEssentials\__init__.py:1078
 msgid "No shortcut performed from a braille display"
 msgstr "Немає комбінацій для виконання на брайлівському дисплеї"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1100
+#: addon\globalPlugins\brailleEssentials\__init__.py:1099
 msgid "Braille Essentials reloaded"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1103
+#: addon\globalPlugins\brailleEssentials\__init__.py:1102
 msgid "Reload Braille Essentials settings, gesture maps, and patches without restarting NVDA"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1110
+#: addon\globalPlugins\brailleEssentials\__init__.py:1109
 msgid "Reload the primary braille display chosen in Braille Essentials or NVDA (when that slot follows NVDA's active display)"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1118
+#: addon\globalPlugins\brailleEssentials\__init__.py:1117
 msgid "Reload the second favorite braille display chosen in Braille Essentials settings"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1129
+#: addon\globalPlugins\brailleEssentials\__init__.py:1128
 msgid "No braille display specified. No reload to do"
 msgstr "Брайлівський дисплей не вказано. Перезавантажувати не потрібно"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "WIN"
 msgstr "WIN"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "CTRL"
 msgstr "CTRL"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "SHIFT"
 msgstr "shift"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1152
+#: addon\globalPlugins\brailleEssentials\__init__.py:1151
 msgid "ALT"
 msgstr "ALT"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1274
+#: addon\globalPlugins\brailleEssentials\__init__.py:1273
 msgid "Cancel staged modifier keys from the braille keyboard before emulating a PC shortcut"
 msgstr "Скасувати натискання клавіш-модифікаторів на брайлівській клавіатурі перед імітацією комбінації клавіш ПК"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1281
+#: addon\globalPlugins\brailleEssentials\__init__.py:1280
 msgid "Keyboard shortcut cancelled"
 msgstr "Комбінацію клавіш скасовано"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1283
+#: addon\globalPlugins\brailleEssentials\__init__.py:1282
 msgid "Scroll the braille display backward by one full width"
 msgstr "Прокрутити дисплей Брайля назад на всю ширину"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1287
+#: addon\globalPlugins\brailleEssentials\__init__.py:1286
 msgid "Scroll the braille display forward by one full width"
 msgstr "Прокрутити дисплей Брайля вперед на всю ширину"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1324
+#: addon\globalPlugins\brailleEssentials\__init__.py:1323
 msgid "Developer: toggle verbose logging of text info at the review cursor"
 msgstr "Розробницьке: увімкнути детальне журналювання текстової інформації під курсором огляду"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1333
+#: addon\globalPlugins\brailleEssentials\__init__.py:1332
 msgid "Save the current braille window as a snapshot; press twice quickly to clear the saved snapshot"
 msgstr "Зберегти поточне вікно шрифту Брайля як знімок; двічі швидко натисніть, щоб видалити збережений знімок"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1341
+#: addon\globalPlugins\brailleEssentials\__init__.py:1340
 msgid "Current braille view saved"
 msgstr "Поточний брайлівський перегляд збережено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1344
+#: addon\globalPlugins\brailleEssentials\__init__.py:1343
 msgid "Buffer cleaned"
 msgstr "Буфер очищено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1347
+#: addon\globalPlugins\brailleEssentials\__init__.py:1346
 msgid "Show the saved braille snapshot briefly; press twice for a browseable copy"
 msgstr "Показати збережений знімок Брайля коротко; натисніть двічі, щоб отримати копію для перегляду"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1355
+#: addon\globalPlugins\brailleEssentials\__init__.py:1354
 msgid "View saved"
 msgstr "Переглянути збережене"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1357
+#: addon\globalPlugins\brailleEssentials\__init__.py:1356
 msgid "Buffer empty"
 msgstr "Буфер порожній"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1387
+#: addon\globalPlugins\brailleEssentials\__init__.py:1386
 msgid "Pause or resume the braille display cell test pattern"
 msgstr "Призупинити або відновити тестовий шаблон комірки брайлівського дисплея"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1394
+#: addon\globalPlugins\brailleEssentials\__init__.py:1393
 msgid "Pause"
 msgstr "Пауза"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1394
+#: addon\globalPlugins\brailleEssentials\__init__.py:1393
 msgid "Resume"
 msgstr "Відновити"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1435
+#: addon\globalPlugins\brailleEssentials\__init__.py:1434
 msgid "Slow down the braille cell test pattern (longer interval between updates)"
 msgstr "Зменшити швидкість тестового шаблону брайлівської комірки (збільшити інтервал між оновленнями)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1442
+#: addon\globalPlugins\brailleEssentials\__init__.py:1441
 msgid "Speed up the braille cell test pattern (shorter interval between updates)"
 msgstr "Збільшити швидкість тестового шаблону брайлівської комірки (зменшити інтервал між оновленнями)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1451
+#: addon\globalPlugins\brailleEssentials\__init__.py:1450
 msgid "Switch to the previous braille cell test pattern"
 msgstr "Перейти до попереднього тестового шаблону комірки Брайля"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1459
-#: addon\globalPlugins\brailleEssentials\__init__.py:1469
+#: addon\globalPlugins\brailleEssentials\__init__.py:1458
+#: addon\globalPlugins\brailleEssentials\__init__.py:1468
 #, python-format
 msgid "Auto test type %d"
 msgstr "Тип тестування автопрокрутки %d"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1461
+#: addon\globalPlugins\brailleEssentials\__init__.py:1460
 msgid "Switch to the next braille cell test pattern"
 msgstr "Перейти до наступного тестового шаблону комірки Брайля"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1473
+#: addon\globalPlugins\brailleEssentials\__init__.py:1472
 msgid "Start or stop the built-in braille cell test pattern (for display alignment and timing)"
 msgstr "Запустити або зупинити тестовий шаблон вбудованої брайлівської комірки (для вирівнювання та синхронізації дисплея)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1486
+#: addon\globalPlugins\brailleEssentials\__init__.py:1485
 msgid "Auto test stopped"
 msgstr "Тестування автопрокрутки зупинено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1497
+#: addon\globalPlugins\brailleEssentials\__init__.py:1496
 msgid "Auto test started. Use the up and down arrow keys to change speed. Use the left and right arrow keys to change test type. Use space key to pause or resume the test. Use escape key to quit"
 msgstr "Тестування автопрокрутки розпочато. Використовуйте стрілки вгору і вниз  для зміни швидкості. Використовуйте стрілки вліво і вправо для зміни типу тестування. Використовуйте пробіл для паузи чи відновлення тестування. Використовуйте escape для виходу"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1506
+#: addon\globalPlugins\brailleEssentials\__init__.py:1505
 msgid "Open the dialog to add or inspect a Liblouis dictionary entry for the character under the review cursor"
 msgstr "Відкрити діалог, щоб додати або переглянути запис у словнику Liblouis для символу, на якому знаходиться курсор"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1514
+#: addon\globalPlugins\brailleEssentials\__init__.py:1513
 msgid "Add dictionary entry or see a dictionary"
 msgstr "Додати словникову статтю або переглянути словник"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1519
+#: addon\globalPlugins\brailleEssentials\__init__.py:1518
 msgid "Skip or include blank lines when scrolling long text in braille"
 msgstr "Пропускати чи враховувати порожні рядки під час прокручування довгого тексту шрифтом Брайля"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1525
+#: addon\globalPlugins\brailleEssentials\__init__.py:1524
 msgid "Skip blank lines enabled"
 msgstr "Пропуск порожніх рядків увімкнено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1527
+#: addon\globalPlugins\brailleEssentials\__init__.py:1526
 msgid "Skip blank lines disabled"
 msgstr "Пропуск порожніх рядків вимкнено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1531
+#: addon\globalPlugins\brailleEssentials\__init__.py:1530
 msgid "Cycle how routing keys behave in edit fields (normal, emulate arrows with beeps, or emulate arrows silently)"
 msgstr "Виберіть режим роботи клавіш навігації в полях редагування (звичайний, імітація стрілок із звуковим сигналом або імітація стрілок без звуку)"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1551
+#: addon\globalPlugins\brailleEssentials\__init__.py:1550
 msgid "Turn Braille Essentials speech history mode on or off (captures speech for later review)"
 msgstr ""
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1557
+#: addon\globalPlugins\brailleEssentials\__init__.py:1556
 msgid "Speech History Mode disabled"
 msgstr "Режим історії мовлення вимкнено"
 
-#: addon\globalPlugins\brailleEssentials\__init__.py:1559
+#: addon\globalPlugins\brailleEssentials\__init__.py:1558
 msgid "Speech History Mode enabled"
 msgstr "Режим історії мовлення увімкнено"
 
@@ -2467,11 +2467,11 @@ msgctxt "excelBrailleAxis"
 msgid "col"
 msgstr ""
 
-#: addon\appModules\brailleExtenderExcel.py:1209
+#: addon\appModules\brailleExtenderExcel.py:1208
 msgid "Cycle Excel braille view (focused cell, row range, or column range on one line)"
 msgstr ""
 
-#: addon\appModules\brailleExtenderExcel.py:1215
+#: addon\appModules\brailleExtenderExcel.py:1214
 msgid "Report cell formulas in braille is disabled. Enable it in Braille Essentials settings, Excel."
 msgstr ""
 
@@ -2509,6 +2509,7 @@ msgstr ""
 #. Brief changelog for this version
 #. Translators: what's new content for the add-on version to be shown in the add-on store
 #: buildVars.py:58
-msgid "* Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands."
+msgid "* Braille Essentials add-on is incompatible with umanWare BrailleNote Evolve. An error dialog will be shown when attempting to install the add-on on the BrailleNote Evolve.\n"
+"* Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands."
 msgstr ""
 
