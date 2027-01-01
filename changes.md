@@ -6,6 +6,7 @@ Note: forked from BrailleExtender in May 2026.
 
 ## Version 27.01
 
+* Braille Essentials add-on is incompatible with umanWare BrailleNote Evolve. An error dialog will be shown when attempting to install the add-on on the BrailleNote Evolve.
 * Changed input and output braille table switch commands from NVDA+Shift+I and NVDA+Shift+U to Control+Shift+NVDA+I and Control+Shift+NVDA+U, respectively to avoid conflicts with NVDA magnifier commands.
 
 ## Version 26.12
