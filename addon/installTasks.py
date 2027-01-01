@@ -2,8 +2,10 @@
 # Makes sure Braille Essentials replaces or disables Braille Extender if it is installed so there is no conflict between them
 # Copies Braille Extender's old configuration directory for Braille Essentials to use if necessary (forking leftovers needing migration)
 # And, prevents Braille Essentials from being installed on older NVDA versions since we will be removing older patch support and switching to new API
+# Further, detects devices such as HumanWare BrailleNote Evolve
+# and prevent installation on them due to braile support subsystem conflicts.
 #
-# Copyright (C) 2026-2027 by Dalen Bernaca, under GPL
+# Copyright (C) 2026-2027 by Dalen Bernaca, Joseph Lee, released under GPL
 
 import shutil
 from os import path
@@ -75,7 +77,26 @@ def fixConfig ():
 		# If Windows weirdness prevents the action, just ignore it and don't bother the user
 		log.info("Migration failed because of: %s" % str(e))
 
+def detectCustomizedNVDA() -> str | None:
+	"""
+	Detect customized NVDA running on devices such as BrailleNote Evolve.
+	Unless otherwise noted, these devices include NVDA versions with custom braille subsystem features.
+	For example, BrailleNote Evolve changes braille output mechanics in places like File Explorer.
+	Returns: the name of the device with custom NVDA/braile subsystem (vendor, device model for use in the error dialog).
+	Returning None means this is NOT a custom NvDA.
+	"""
+	try:
+		# BrailleNote Evolve
+		import humanware
+		return "HumanWare BrailleNote Evolve"
+	except ModuleNotFoundError:
+		# Vanilla (regular) NVDA
+		return None
+
 def onInstall ():
+	if (deviceName := detectCustomizedNVDA()) is not None:
+		wx.MessageBox("We are sorry, but Braille Essentials add-on does not support your device ({device}).\nThe add-on will not be installed.".format(device=deviceName), "Installation Prevented", wx.ICON_ERROR|wx.OK|wx.CENTRE)
+		raise RuntimeError("This add-on cannot be installed on this device")
 	if (version_year, version_major, version_minor) < (2025, 3, 3):
 		# No incompatibility overrides for us
 		# Applicable if attempting to install manually on older NVDA releases
